@@ -31,6 +31,7 @@
   const group = (name, list) => (list.length ? `<section class="tq-group"><h2 class="tq-gh">${esc(name)}</h2><div class="tq-grid">${list.map(card).join('')}</div></section>` : '');
 
   function list() {
+    document.documentElement.classList.remove('pp3-open'); DU.$$('body > .pp3-drawer, body > .pp3-tab').forEach((x) => x.remove());
     document.title = 'Team · Dallas United FC';
     main.innerHTML = `
     ${DU.oldHeaders(d) ? `    <section class="tq-top-sec">
@@ -73,6 +74,7 @@
   }
 
   function open(id) {
+    document.documentElement.classList.remove('pp3-open');
     const p = people.find((x) => x.id === id); if (!p) { list(); return; }
     const isP = p.group === 'Player';
     const cardOn = ((d.cardP || {})[p.id] || {}).on !== false && DU.on('walletCards', d);
@@ -128,20 +130,29 @@
           <dl class="pp3-facts">${facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>
           ${cardOn ? `<button type="button" class="v2-btn v2-btn-p pp3-card" data-pcard>${DU.x('pp.card', 'Get player card')}</button>` : ''}
         </div>
-        <div class="pp3-pic">${p.img ? DU.media(p.img, `alt="${esc(p.first)} ${esc(p.last)}"`) : ''}${p.no ? `<span class="pp3-no">${esc(p.no)}</span>` : ''}</div>
+        <div class="pp3-pic">${p.img ? DU.media(p.img, `alt="${esc(p.first)} ${esc(p.last)}"`) : ''}${p.no ? `<span class="pp3-no">${esc(p.no)}</span>` : ''}${cardOn ? `<button type="button" class="v2-btn v2-btn-p pp3-card2" data-pcard>${DU.x('pp.card', 'Get player card')}</button>` : ''}</div>
       </div>
       <button type="button" class="pp3-tab" data-pick aria-expanded="false" aria-controls="pp3-drawer">${isP ? DU.x('pp.pick', 'Pick player') : DU.x('pp.pickS', 'Pick staff')} <span aria-hidden="true">‹</span></button>
       <aside class="pp3-drawer" id="pp3-drawer" aria-label="${isP ? DU.x('pp.pick', 'Pick player') : DU.x('pp.pickS', 'Pick staff')}"><ul>${squad.map((x) => `<li><a href="team.html?p=${encodeURIComponent(x.id)}" data-open="${esc(x.id)}" class="${x.id === p.id ? 'on' : ''}"><span class="pp3-dp">${x.img ? `<img src="${esc(x.img)}" alt="" loading="lazy">` : ''}</span><span class="pp3-dn">${esc(x.first)}<br>${esc(x.last)}</span></a></li>`).join('')}</ul></aside>
-    </section>${statsHTML}`;
+    </section>${statsHTML}
+    <button type="button" class="pp3-pickb" data-pick aria-controls="pp3-drawer">${isP ? DU.x('pp.pick', 'Pick player') : DU.x('pp.pickS', 'Pick staff')}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg></button>`;
     bindOpen();
-    const tab = DU.$('[data-pick]'), sec = DU.$('.pp3');
-    tab.addEventListener('click', () => { const on = !sec.classList.contains('pick'); sec.classList.toggle('pick', on); tab.setAttribute('aria-expanded', String(on)); });
-    const pc = DU.$('[data-pcard]');
-    if (pc) pc.addEventListener('click', () => {
+    const tabs = DU.$$('[data-pick]'), sec = DU.$('.pp3');
+    tabs.forEach((tab) => tab.addEventListener('click', () => { const on = !sec.classList.contains('pick'); sec.classList.toggle('pick', on); document.documentElement.classList.toggle('pp3-open', on); tabs.forEach((x) => x.setAttribute('aria-expanded', String(on))); }));
+    // the player list sits on top of everything (phone: a sheet from the bottom; computer: a panel on the right), so it works wherever you have scrolled to
+    { const t0 = DU.$('.pp3 .pp3-tab'); if (t0) { DU.$$('body > .pp3-tab').forEach((x) => x.remove()); document.body.appendChild(t0); } }
+    const dr = DU.$('#pp3-drawer'); if (dr) { DU.$$('body > .pp3-drawer').forEach((x) => { if (x !== dr) x.remove(); }); document.body.appendChild(dr); dr.addEventListener('click', (e) => { if (e.target.closest('a')) { document.documentElement.classList.remove('pp3-open'); } }); }
+    // phones: the name stays on one line, as big as it fits
+    const nm = DU.$('.pp3-name'); const fit = () => { if (!nm || innerWidth > 760) { if (nm) nm.style.fontSize = ''; return; } let fs = Math.min(72, innerWidth * 0.17); nm.style.fontSize = `${fs}px`; while (nm.scrollWidth > nm.clientWidth + 1 && fs > 22) { fs -= 1; nm.style.fontSize = `${fs}px`; } };
+    fit(); addEventListener('resize', fit); if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+    // phones: the "Pick player" button sticks to the bottom of the screen until the newsletter comes into view
+    const pb = DU.$('.pp3-pickb'), nl = DU.$('.ft3-nl, .v2-ft');
+    const tb2 = DU.$('.pp3-tab'); if (nl && 'IntersectionObserver' in window) new IntersectionObserver((en) => [pb, tb2].forEach((x) => x && x.classList.toggle('gone', en[0].isIntersecting))).observe(nl);
+    DU.$$('[data-pcard]').forEach((pc) => pc.addEventListener('click', () => {
       const m = DU.modal(`<div class="stack" style="--gap:18px;padding:clamp(22px,4vw,36px);align-items:center;text-align:center"><h2 class="display" style="font-size:34px">${isP ? tr('t.card') : 'Get the staff card'}</h2><p class="muted" style="margin:0">${isP ? tr('t.cardText') : 'Free. Save it to your phone wallet.'}</p>${walletCard(p)}
         <div class="row" style="--gap:10px;justify-content:center"><button type="button" class="wallet-btn" style="background:#000;color:#fff;border:none" data-wallet="Apple Wallet">${tr('t.apple')}</button><button type="button" class="wallet-btn" style="background:#fff;color:var(--navy);border:2px solid var(--navy)" data-wallet="Google Wallet">${tr('t.gwallet')}</button></div></div>`, { label: `${p.first} ${p.last} card`, style: 'max-width:520px' });
       DU.$$('[data-wallet]', m.el).forEach((b) => b.addEventListener('click', () => DU.toast(`${p.first}’s card is ready for ${b.dataset.wallet}. (Real Wallet passes are switched on when the site goes live.)`)));
-    });
+    }));
     window.scrollTo(0, 0);
   }
 

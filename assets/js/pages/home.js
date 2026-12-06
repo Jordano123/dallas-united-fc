@@ -52,7 +52,7 @@
 
   const lead = posts.find((p) => p.featured && !heroPosts.slice(0, 1).includes(p)) || posts[0];
   const rest = posts.filter((p) => p !== lead).slice(0, 8);
-  const newsBox = (p, i) => { const v = DU.isVideo(p.img) || /video|highlight/i.test(p.cat || ''); return `<a class="nb${p.size === 'Wide' || (p.size !== 'Normal' && i % 4 === 2) ? ' nb-w' : ''}" href="news.html?post=${esc(p.id)}">${pic(p.img || DU.pic('brand.noPhoto', 'assets/img/stadium-night.jpg'))}<span class="nb-sh"></span>${v ? `<span class="nb-play">${DU.lu('play')}</span>` : ''}<span class="nb-tx"><span class="nb-cat">${esc(p.cat)}</span><span class="nb-t">${esc(t(p.title))}</span><span class="nb-btn">${v ? DU.x('hx.watchVid', 'Watch video') : DU.x('hx.readArt', 'Read article')}</span></span></a>`; };
+  const newsBox = DU.newsBox;
   const newsCard = (p) => `<a class="hx-nc" href="news.html?post=${esc(p.id)}"><span class="hx-ncp">${pic(p.img)}</span><span class="hx-ncx"><span class="v2-kick cat">${esc(p.cat)}</span><span class="hx-nct">${esc(t(p.title))}</span><span class="hx-date">${esc(DU.fmtDate(p.date))}</span></span></a>`;
 
   const igLink = d.settings.instagram || `https://instagram.com/${H.igHandle || ''}`;
@@ -101,7 +101,7 @@
     ${usePic ? `<img class="hh-poster" id="hhPic" src="${esc(H.hhImg || H.hhPoster || 'assets/video/club-loop-poster.jpg')}" alt="">` : `<video id="hhVid" src="${esc(H.hhVideo || d.homeTexts.videoUrl || 'assets/video/club-loop.mp4')}" poster="${esc(H.hhPoster || d.homeTexts.videoImg || 'assets/video/club-loop-poster.jpg')}" autoplay muted loop playsinline preload="auto" disablepictureinpicture></video>`}
     <div class="hh-shade"></div><div class="hh-cap" id="hhCap" aria-live="off"></div>
     <div class="hh-corner hh-chrome"></div>
-    <nav class="hh-qk" aria-label="${esc(tr('hh.quick', 'Quick links'))}">${DU.railItems(d).map(([, l, h]) => `<a href="${h}">${esc(l)}</a>`).join('')}<button type="button" data-hh-open>${esc(tr('hh.more', 'More'))}</button></nav>
+    <nav class="hh-qk" aria-label="${esc(tr('hh.quick', 'Quick links'))}">${DU.railItems(d).map(([, l, h]) => `<a href="${h}">${esc(l)}</a>`).join('')}<button type="button" class="hh-qkm" data-hh-open aria-label="${esc(tr('hh.more', 'More'))}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></nav>
     <button type="button" class="hh-up" id="hhUp" aria-label="${esc(tr('hh.upOn', 'Show only the video'))}"><svg class="hh-mouse" viewBox="0 0 28 54" aria-hidden="true"><path class="hh-cu" d="m8.5 7.5 5.5-5 5.5 5"/><rect x="3.5" y="13" width="21" height="29" rx="10.5"/><path class="hh-wheel" d="M14 19.5v5"/><path class="hh-cd" d="m8.5 47.5 5.5 5 5.5-5"/></svg></button>
     </section>`;
   const pth = (dd, i, c) => `<path pathLength="1" style="--i:${i}"${c ? ` class="${c}"` : ''} d="${dd}"/>`;
@@ -144,7 +144,7 @@ ${on('news') && posts.length ? `
 ${(H.igOn !== false) || (d.homeTexts.videoOn && d.homeTexts.videoUrl && on('video')) ? `
   <section class="v2-sec v2-wt hx-social">
     ${H.igOn !== false ? `<div class="v2-wrap">
-      <div class="hx-igh"><img class="hx-igav" src="${DU.CREST}" alt=""><span class="hx-ign"><b data-ig-user>${esc(H.igHandle || 'dallasunitedfc')}</b><span data-ig-name>${esc(H.igName || d.settings.clubName)}</span></span><span class="hx-igst" data-ig-st>${[[H.igPosts, DU.x('hx.igP', 'posts')], [H.igFollowers, DU.x('hx.igF', 'followers')], [H.igFollowing, DU.x('hx.igFg', 'following')]].filter(([n]) => n !== undefined && n !== '').map(([n, l]) => `<span><b>${esc(n)}</b><small>${l}</small></span>`).join('')}</span><a class="v2-btn v2-btn-d" href="${esc(igLink)}" target="_blank" rel="noopener">${sv('instagram')}${DU.x('hx.follow', 'Follow')}</a></div>
+      ${DU.igHead({ handle: H.igHandle || 'dallasunitedfc', name: H.igName || d.settings.clubName, posts: H.igPosts, followers: H.igFollowers, following: H.igFollowing, link: igLink })}
       <div class="hx-igw"><button type="button" class="hx-iga prev" data-igm="-1" aria-label="${esc(DU.x('hx.igPrev', 'Previous posts'))}">${DU.lu('chevron-left')}</button><div class="hx-igg" data-ig>${igPages(igManual.slice(0, 20))}</div><button type="button" class="hx-iga next" data-igm="1" aria-label="${esc(DU.x('hx.igNext', 'More posts'))}">${DU.lu('chevron-right')}</button></div>
     </div>` : ''}
   </section>` : ''}

@@ -15,7 +15,7 @@ window.DU = window.DU || {};
   });
 
   DU.DEFAULTS = {
-    version: 41,
+    version: 43,
     settings: {
       clubName: 'Dallas United FC', shortName: 'DU', runningManUrl: '', runningManName: 'Running Man', runningManYear: '2028', league: 'MPL', leagueShort: 'MPL', leagueDivision: '', leagueFull: 'Metroplex Premier League', leagueUrl: '', stadium: 'Home field (to be announced)', upslUrl: 'https://division1.upsl.com/standings/', upslConf: '',
       address: '1200 Main Street, Dallas, TX 75201', email: 'hello@dallasunitedfc.com', phone: '(214) 555-0199',
@@ -111,7 +111,7 @@ window.DU = window.DU || {};
       { id: 'ss2', date: '2027-01-10', time: '09:00', place: 'Fair Park Fields, Dallas', cap: 40, signed: 14 },
       { id: 'ss3', date: '2027-01-16', time: '10:00', place: 'Kiest Park, Dallas', cap: 30, signed: 4 }
     ],
-    tryTexts: { spotsOn: true, dayOn: true, dayTitle: T('What a tryout looks like', 'Cómo es una prueba', 'Le déroulé des détections'), open: true, minAge: 18, fee: 0, feeNote: T('Payment details follow by email.'), venue: 'Fair Park Fields, Dallas', ageText: T('18 and older'), waiverOn: true, heroImg: IMG('training.jpg'), intro: T('Dallas United is building its first squad. Three sessions this November. Players 18 and over. No agent, no fee, just your boots.', 'Dallas United está formando su primer equipo. Tres sesiones en noviembre. Jugadores mayores de 18. Sin agente, sin costo, solo tus botas.', 'Dallas United construit sa première équipe. Trois séances en novembre. Joueurs de 18 ans et plus. Pas d’agent, pas de frais, juste tes crampons.') },
+    tryTexts: { spotsOn: false, dayOn: true, dayTitle: T('What a tryout looks like', 'Cómo es una prueba', 'Le déroulé des détections'), open: true, minAge: 18, fee: 0, feeNote: T('Payment details follow by email.'), venue: 'Fair Park Fields, Dallas', ageText: T('18 and older'), waiverOn: true, heroImg: IMG('training.jpg'), intro: T('Dallas United is building its first squad. Three sessions this November. Players 18 and over. No agent, no fee, just your boots.', 'Dallas United está formando su primer equipo. Tres sesiones en noviembre. Jugadores mayores de 18. Sin agente, sin costo, solo tus botas.', 'Dallas United construit sa première équipe. Trois séances en novembre. Joueurs de 18 ans et plus. Pas d’agent, pas de frais, juste tes crampons.') },
     steps: [
       { id: 'st1', n: '01', title: T('Register online', 'Regístrate en línea', 'Inscris-toi en ligne'), text: T('Pick a session and fill in a two-minute form.', 'Elige una sesión y llena un formulario de dos minutos.', 'Choisis une séance et remplis un formulaire de deux minutes.') },
       { id: 'st2', n: '02', title: T('Show up and play', 'Ven y juega', 'Viens et joue'), text: T('Warm-up, drills, then games in front of the coaches.', 'Calentamiento, ejercicios y partidos frente a los entrenadores.', 'Échauffement, exercices, puis matchs devant les coachs.') },
@@ -243,7 +243,7 @@ window.DU = window.DU || {};
       heroCount: 4, heroSecs: 6,
       hhOn: true, hhVideo: 'assets/video/club-loop.mp4', hhPoster: 'assets/video/club-loop-poster.jpg', hhCaps: T('Dallas born. / Dallas built. / Dallas United.', 'Nacidos en Dallas. / Hechos en Dallas. / Dallas United.', 'Nés à Dallas. / Faits à Dallas. / Dallas United.'), nextBg: 'None', bgLook: 'Clear', mtnOldArt: false,
       mtnOn: true, mtnName: 'Dallas United', mtnLine: T('We are Dallas', 'Somos Dallas', 'Nous sommes Dallas'), founded: 'The Herons', foundedLabel: T('Nickname', 'Apodo', 'Surnom'), mtnArt: true, armImg: '', hhCapsOn: false, mtnSix: T(''), mtnCoords: '32.7767° N · 96.7970° W', sig2On: true, sigImg2: '', sigRole2: T('Co-founder, Dallas United FC', 'Cofundador, Dallas United FC', 'Cofondateur, Dallas United FC'), sigImg: '', sigRole: T('Founder, Dallas United FC', 'Fundador, Dallas United FC', 'Fondateur, Dallas United FC'),
-      ig214On: true, ig214Handle: 'wearedallasunited', ig214Name: 'We Are Dallas',
+      ig214On: true, ig214Handle: 'wearedallasunited', ig214Name: 'We Are Dallas', ig214Posts: '36', ig214Followers: '820', ig214Following: '140',
       igOn: true, igHandle: 'dallasunitedfc', igName: 'Dallas United FC', igFeed: '', igPosts: '48', igFollowers: '1,250', igFollowing: '180',
       tvText: T(''), tvImg: IMG('fans.jpg'),
       gamesOn: true, gamesTitle: T('Games', 'Partidos', 'Matchs'), gamesText: T(''), gamesImg: IMG('stadium-night.jpg'),

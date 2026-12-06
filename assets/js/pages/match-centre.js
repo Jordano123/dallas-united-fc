@@ -47,7 +47,7 @@
     const byId = (pid) => d.people.find((p) => p.id === pid);
     const evs = ranLive ? (L.events || []) : (Array.isArray(f.events) ? f.events : []);
     const goalMins = (p) => {
-      if (ranLive) return evs.filter((e) => e.kind === 'goal' && e.dd && e.pid === p.id && !e.og).map((e) => `${e.min}’${e.pen ? ' (P)' : ''}`);
+      if (ranLive || evs.some((e) => e.kind === 'goal' && e.pid)) return evs.filter((e) => e.kind === 'goal' && e.dd && e.pid === p.id && !e.og).map((e) => `${e.min}’${e.pen ? ' (P)' : ''}`);
       return scorers.filter((s) => s.toLowerCase().startsWith(String(p.last || '').toLowerCase())).map((s) => (s.match(/\d+\s*(\+\s*\d+)?/) || [''])[0].replace(/\s/g, '')).filter(Boolean).map((m) => `${m}’`);
     };
     const chip = (ico, txt, cls) => `<span class="mcq-chip ${cls || ''}">${ico}${esc(txt)}</span>`;

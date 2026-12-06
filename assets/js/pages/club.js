@@ -18,7 +18,7 @@
     const link = `https://instagram.com/${handle}`;
     const posts = (d.igPosts || []).filter((p) => p.img).map((p) => ({ image: p.img, caption: t(p.caption), link: p.link, kind: p.kind || '', likes: p.likes, comments: p.comments, date: p.date }));
     return `<section class="v2-sec v2-wt hx-social c214-ig"><div class="v2-wrap">
-      <div class="hx-igh"><img class="hx-igav" src="${esc(DU.CREST)}" alt=""><span class="hx-ign"><b>${esc(handle)}</b><span>${esc(t(H2.ig214Name) || H2.ig214Name || 'We Are Dallas')}</span></span><a class="v2-btn v2-btn-d" href="${esc(link)}" target="_blank" rel="noopener">${DU.brand('instagram')}${DU.x('hx.follow', 'Follow')}</a></div>
+      ${DU.igHead({ handle, name: t(H2.ig214Name) || H2.ig214Name || 'We Are Dallas', posts: H2.ig214Posts, followers: H2.ig214Followers, following: H2.ig214Following, link })}
       ${DU.igGrid(posts, link)}</div></section>`;
   };
   if (me) { const fresh = members().find((m) => m.id === me.id); if (fresh) me = fresh; }

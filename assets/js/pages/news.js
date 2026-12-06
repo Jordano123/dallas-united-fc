@@ -26,13 +26,12 @@
             ${paras.map((x) => `<p>${esc(x)}</p>`).join('')}
             ${(p.photos || []).filter(Boolean).length ? `<div class="jx-pics">${(p.photos || []).filter(Boolean).map((src, k) => `<button type="button" class="jx-pic" data-gp="${k}" aria-label="${DU.x('ph.open', 'Open photo')} ${k + 1}">${pic(src)}</button>`).join('')}</div>` : ''}
             ${DU.shareRow(p)}
-            <a class="v2-more nx-back" href="news.html">${sv('left')}${DU.x('news.back', 'All news')}</a>
           </div>
         </div>
       </div>
     </article>
     ${more.length ? `<section class="v2-sec v2-lt nbx nx-more2" data-slider aria-label="${DU.x('news.moreH', 'More news')}"><div class="v2-wrap">
-      <h2 class="v2-h2 nx-more-h">${DU.x('news.moreH', 'More news')}</h2>
+      <h2 class="sr-only">${DU.x('news.moreH', 'More news')}</h2>
       <div class="v2-trk nb-trk" data-trk>${more.map(DU.newsBox).join('')}</div>
       <div class="nbx-bar hx-foot"><div class="v2-arr"><button type="button" class="v2-ic" data-move="-1" aria-label="${DU.x('hx.prevN', 'Earlier news')}">${sv('left')}</button><button type="button" class="v2-ic" data-move="1" aria-label="${DU.x('hx.nextN', 'More news')}">${sv('right')}</button></div><a class="v2-more" href="news.html">${sv('right')}${DU.x('hx.allNews', 'All news')}</a></div>
     </div></section>` : ''}`;
@@ -57,7 +56,7 @@
   const STEP = 12;
   // Juventus-style news boxes: picture fills the box, date + headline at the bottom; galleries show how many photos
   const card = (p) => { const v = p.video || DU.isVideo(p.img); const g = (p.photos || []).filter(Boolean).length;
-    return `<a class="jx${g > 1 ? ' jx-gal' : ''}" href="news.html?post=${esc(p.id)}">${pic(p.img || (g ? p.photos[0] : '') || DU.pic('brand.noPhoto', 'assets/img/stadium-night.jpg'))}<span class="jx-sh"></span>${v ? `<span class="jx-play">${DU.lu('play')}</span>` : ''}<span class="jx-tx"><span class="jx-d">${esc(DU.fmtDate(p.date))}<i aria-hidden="true">·</i>${esc(g > 1 ? DU.x('news.gallery', 'Gallery') : p.cat)}</span><span class="jx-t">${esc(t(p.title))}</span></span>${g > 1 ? `<span class="jx-n" aria-label="${g} ${DU.x('ph.n', 'photos')}"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/></svg>${g}</span>` : ''}</a>`; };
+    return `<a class="jx${g > 1 ? ' jx-gal' : ''}${DU.newsWide(p) ? ' jx-w' : ''}" href="news.html?post=${esc(p.id)}">${pic(p.img || (g ? p.photos[0] : '') || DU.pic('brand.noPhoto', 'assets/img/stadium-night.jpg'))}<span class="jx-sh"></span>${v ? `<span class="jx-play">${DU.lu('play')}</span>` : ''}<span class="jx-tx"><span class="jx-d">${esc(DU.fmtDate(p.date))}<i aria-hidden="true">·</i>${esc(g > 1 ? DU.x('news.gallery', 'Gallery') : p.cat)}</span><span class="jx-t">${esc(t(p.title))}</span></span>${g > 1 ? `<span class="jx-n" aria-label="${g} ${DU.x('ph.n', 'photos')}"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/></svg>${g}</span>` : ''}</a>`; };
 
   main.innerHTML = `
   ${DU.oldHeaders(d) ? `  <section class="nh-hero"><span class="nh-bg">${pic(DU.pic('news.hero', (posts[0] && posts[0].img) || 'assets/img/matchday-stadium.jpg'))}</span><span class="nh-sh" aria-hidden="true"></span>

@@ -80,6 +80,10 @@ window.DU = window.DU || {};
       if ((d.version || 1) < 14 && Array.isArray(d.videos)) {
         d.videos.forEach((v) => { const b = (base.videos || []).find((x) => x.id === v.id); if (b && v.tag === undefined) { v.tag = b.tag || ''; v.slide = !!b.slide; } });
       }
+      if ((d.version || 1) < 43) { if (d.tryTexts) d.tryTexts.spotsOn = false; /* spots-left counter off */ }
+      if ((d.version || 1) < 42) {
+        const H = d.home2 || {}; if (H.ig214Posts === undefined) { H.ig214Posts = '36'; H.ig214Followers = '820'; H.ig214Following = '140'; }
+      }
       if ((d.version || 1) < 41) {
         // sample photo gallery post (shows how galleries look on the News page)
         if (Array.isArray(d.posts) && !d.posts.some((p) => p.id === 'ng1')) { const I = (f) => `assets/img/${f}`; d.posts.push({ id: 'ng1', title: { EN: 'Gallery | Our people, our city', ES: 'Galería | Nuestra gente, nuestra ciudad', FR: 'Galerie | Nos gens, notre ville' }, cat: 'Club', img: I('fans.jpg'), photos: ['fans.jpg', 'celebrate.jpg', 'community.jpg', 'matchday-stadium.jpg', 'stadium-night.jpg', 'flag.jpg'].map(I), sum: { EN: 'Photos from our first weeks as a club.', ES: 'Fotos de nuestras primeras semanas como club.', FR: 'Photos de nos premières semaines en tant que club.' }, body: { EN: 'Tap any photo to see it big.', ES: 'Toca una foto para verla en grande.', FR: 'Touchez une photo pour l’agrandir.' }, status: 'Published', date: '2026-11-13', featured: false, social: {} }); }
