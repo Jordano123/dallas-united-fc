@@ -1,0 +1,14 @@
+name = "dallas-united-instagram"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+
+[vars]
+ALLOWED_ORIGINS = "*"
+POST_COUNT = "12"
+
+[[kv_namespaces]]
+binding = "IG"
+id = "PASTE_YOUR_KV_ID_HERE"
+
+[triggers]
+crons = ["0 * * * *"]
