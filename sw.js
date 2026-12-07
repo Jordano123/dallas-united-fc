@@ -1,4 +1,4 @@
-const CACHE = 'du-v71';
+const CACHE = 'du-v72';
 const CORE = ['index.html', 'assets/css/site.css', 'assets/js/data.js', 'assets/js/store.js', 'assets/js/firebase-config.js', 'assets/js/cloud.js', 'assets/js/i18n.js', 'assets/js/ui.js', 'assets/brand/crest.svg', 'assets/brand/crest-jersey.svg', '404.html'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(CORE)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim())); });

@@ -145,8 +145,8 @@
     // phones: the name stays on one line, as big as it fits
     const nm = DU.$('.pp3-name'); const fit = () => { if (!nm || innerWidth > 760) { if (nm) nm.style.fontSize = ''; return; } let fs = Math.min(72, innerWidth * 0.17); nm.style.fontSize = `${fs}px`; while (nm.scrollWidth > nm.clientWidth + 1 && fs > 22) { fs -= 1; nm.style.fontSize = `${fs}px`; } };
     fit(); addEventListener('resize', fit); if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
-    // phones: the "Pick player" button sticks to the bottom of the screen until the newsletter comes into view
-    const pb = DU.$('.pp3-pickb'), nl = DU.$('.ft3-nl, .v2-ft');
+    // phones: the "Pick player" button sticks to the bottom of the screen until the footer comes into view
+    const pb = DU.$('.pp3-pickb'), nl = DU.$('.v2-ft') || DU.$('.ft3-nl');
     const tb2 = DU.$('.pp3-tab'); if (nl && 'IntersectionObserver' in window) new IntersectionObserver((en) => [pb, tb2].forEach((x) => x && x.classList.toggle('gone', en[0].isIntersecting))).observe(nl);
     DU.$$('[data-pcard]').forEach((pc) => pc.addEventListener('click', () => {
       const m = DU.modal(`<div class="stack" style="--gap:18px;padding:clamp(22px,4vw,36px);align-items:center;text-align:center"><h2 class="display" style="font-size:34px">${isP ? tr('t.card') : 'Get the staff card'}</h2><p class="muted" style="margin:0">${isP ? tr('t.cardText') : 'Free. Save it to your phone wallet.'}</p>${walletCard(p)}

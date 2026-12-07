@@ -2007,3 +2007,21 @@ html body .tb, html body .v2-bar { transition: transform .35s ease, opacity .35s
   html.pp3-open body .pp3-tab { right: 240px !important; opacity: 1; pointer-events: auto; }
 }
 html.tb-gone body.hh .tb, html.tb-gone body.hh .tb.solid, html.tb-gone.hh-bo body.hh .tb, html.tb-gone body.hh .hh-rl, html.tb-gone body.hh .hh-rr { transform: translateY(-110%) !important; opacity: 0 !important; pointer-events: none !important; }
+
+/* ===== Round 20 ===== */
+/* home hero mouse: gone as soon as you scroll */
+html.hh-scrolled body .hh-up { opacity: 0 !important; pointer-events: none !important; transition: opacity .3s ease !important; }
+/* team cards on phones: one clean slate card, no bright band; text on a soft dark shade */
+@media (max-width: 760px) {
+  html body .tq-card { background: radial-gradient(110% 80% at 70% 30%, #5A6F82 0%, #44596B 45%, #2E3F4E 100%) !important; color: #fff !important; }
+  html body .tq-card::before { border-color: rgba(255,255,255,.05); }
+  html body .tq-card .tq-pic { left: 18% !important; }
+  html body .tq-card .tq-shade { background: linear-gradient(90deg, rgba(20,28,36,.78) 0%, rgba(20,28,36,.45) 34%, rgba(20,28,36,0) 60%) !important; }
+  html body .tq-card .tq-no { color: #fff !important; }
+  html body .tq-card .tq-first { color: rgba(255,255,255,.8) !important; }
+  html body .tq-card .tq-last { color: #fff !important; }
+  html body .tq-card .tq-role { color: #F2C230 !important; }
+  /* player page: room under the menu bar, and between the name and the photo */
+  html body .pp3-in { padding-top: calc(var(--tb-h, 64px) + clamp(56px, 12vh, 110px)) !important; gap: 22px !important; }
+  html body .pp3-name { margin: 8px 0 10px !important; }
+}

@@ -76,6 +76,8 @@ window.DU = window.DU || {};
     addEventListener('scroll', () => requestAnimationFrame(chk), { passive: true }); addEventListener('resize', chk); setTimeout(chk, 400);
   };
   DU.tbHideAtFooter();
+  // home hero: the scroll mouse disappears as soon as you start scrolling
+  addEventListener('scroll', () => document.documentElement.classList.toggle('hh-scrolled', scrollY > 10), { passive: true });
   DU.isStaff = () => { try { return !!localStorage.getItem('du-admin'); } catch (e) { return false; } };
   DU.staffBar = (why) => { if (!DU.isStaff() || document.getElementById('duStaffBar')) return; const b = document.createElement('div'); b.id = 'duStaffBar'; b.className = 'du-staffbar';
     b.innerHTML = `<b>Staff preview</b><span>${why || 'This page is hidden from fans. You can see it because you are signed in to Admin.'}</span><a href="login.html">Fan login</a><a href="account.html?asFan=maria">Fan account</a><a href="shop.html">Shop</a><a href="founders.html">Founders</a><a href="admin.html">Back to Admin</a><button type="button" aria-label="Hide">×</button>`;
@@ -1149,7 +1151,7 @@ window.DU = window.DU || {};
           <p class="v2-ok" hidden data-ok>${tr('f.newsletterOk')}</p></form></div></section>` : ''}
       <footer class="v2-ft">
         <div class="v2-wrap">
-          <div class="v2-ftt"><div class="v2-fth"><p class="v2-fwe" data-en="${DU.esc(DU.x('v2.fwe', 'WE ARE DALLAS'))}" data-es="${DU.esc(DU.x('v2.fwes', 'THE HERONS'))}">${DU.esc(DU.x('v2.fwe', 'WE ARE DALLAS'))}</p><div class="v2-fts">${DU.socialBtns(d)}</div></div><a class="v2-fcr" href="index.html" aria-label="Dallas United FC"><img src="${DU.CREST_DISC}" alt=""></a></div>
+          <div class="v2-ftt"><div class="v2-fth"><p class="v2-fwe" data-en="${DU.esc(DU.x('v2.fwe', 'WE ARE DALLAS'))}" data-es="${DU.esc(DU.x('v2.fwes', 'THE HERONS'))}">${DU.esc(DU.x('v2.fwe', 'WE ARE DALLAS'))}</p><div class="v2-fts">${DU.socialBtns(d)}</div></div><a class="v2-fcr" href="index.html" aria-label="Dallas United FC"><img src="${DU.CREST}" alt=""></a></div>
           <nav class="v2-ftc" aria-label="${tr('f.club')}">
             ${col(tr('nav.matches'), [a('matches', 'matches.html', DU.x('v2.f1', 'Fixtures & results')), a('standings', 'matches.html?tab=standings', tr('h.standings')), a('matchCentre', 'match-centre.html', tr('c.matchCentre')), a('matches', 'matchday.html', DU.x('v2.fmd', 'Matchday guide'))])}
             ${col(tr('nav.team'), [a('team', 'team.html', DU.x('v2.f2', 'Players & staff')), a('tryouts', 'tryouts.html', tr('nav.tryouts'))])}
