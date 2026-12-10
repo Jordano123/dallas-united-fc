@@ -1,0 +1,979 @@
+/* AUTO-BUILT by tools/blue.py — Trinity blue try-out. Do not edit by hand; edit theme-blue-extra.css instead. */
+html.th-blue .chip { border: 1px solid rgba(255,255,255,.2) }
+html.th-blue .input, html.th-blue .field input, html.th-blue .field select, html.th-blue .field textarea { border: 1px solid rgba(255,255,255,.2) }
+html.th-blue .standings tr.is-us td { background: rgba(255,255,255,.07) }
+html.th-blue .site-footer .watermark { color: rgba(255,255,255,.78) }
+html.th-blue .faq-item { border-top: 1px solid rgba(255,255,255,.2) }
+html.th-blue .auth-or::before, html.th-blue .auth-or::after { background: rgba(255,255,255,.07) }
+html.th-blue .auth-google { border: 1.5px solid rgba(255,255,255,.2) }
+html.th-blue .auth-apple { background: #2F7FC1 }
+html.th-blue .auth-legal { border-top: 1px solid rgba(255,255,255,.2) }
+html.th-blue .ev-miss { background: #3A4D5E }
+html.th-blue .story-open .txt { color: rgba(255,255,255,.78) }
+html.th-blue .crest-show { background: radial-gradient(circle at 50% 45%, #3A4D5E 0%, var(--navy) 62%) }
+html.th-blue .pieces p { color: rgba(255,255,255,.78) }
+html.th-blue .colors4 p { color: rgba(255,255,255,.78) }
+html.th-blue .xmas body::before { background-image: radial-gradient(2px 2px at 20px 30px, rgba(255,255,255,.07) 50%, transparent 51%), radial-gradient(3px 3px at 120px 80px, rgba(255,255,255,.9) 50%, transparent 51%), radial-gradient(2px 2px at 220px 160px, rgba(255,255,255,.07) 50%, transparent 51%), radial-gradient(2.5px 2.5px at 320px 40px, rgba(255,255,255,.85) 50%, transparent 51%), radial-gradient(2px 2px at 60px 220px, rgba(255,255,255,.07) 50%, transparent 51%), radial-gradient(3px 3px at 380px 260px, rgba(255,255,255,.8) 50%, transparent 51%) }
+html.th-blue .soon { background: radial-gradient(circle at 50% 30%, #3A4D5E 0%, #3A4D5E 45%, var(--navy) 100%) }
+html.th-blue .mx-card-head span { color: rgba(255,255,255,.78) }
+html.th-blue .mx-res { background: #3A4D5E }
+html.th-blue .mx-res small { color: rgba(255,255,255,.78) }
+html.th-blue .mx-D { background: #3A4D5E }
+html.th-blue .mx-mini-table th { color: rgba(255,255,255,.78) }
+html.th-blue .mx-hero { background: var(--navy-2, #44596B) }
+html.th-blue .mx-tl-team { color: rgba(255,255,255,.78) }
+html.th-blue .mx-tl-bar { color: rgba(255,255,255,.78) }
+html.th-blue .mx-tl-track { background: #3A4D5E }
+html.th-blue .ev-us { background: rgba(255,255,255,.07) }
+html.th-blue .mx-btn-soft { background: #3A4D5E }
+html.th-blue .mx-stat span { color: rgba(255,255,255,.78) }
+html.th-blue .mx-fx { background: rgba(255,255,255,.07) }
+html.th-blue .mx-white { background: rgba(255,255,255,.07) }
+html.th-blue .crest-scroll { background: linear-gradient(180deg, var(--navy) 0%, #3A4D5E 100%) }
+html.th-blue .mc-hood { color: rgba(255,255,255,.78) !important }
+html.th-blue .club-hero { background: linear-gradient(140deg, #44596B 0%, #3A4D5E 50%, #44596B 100%) }
+html.th-blue .cp-box { background: rgba(255,255,255,.07) }
+html.th-blue .cmp { background: rgba(255,255,255,.07) }
+html.th-blue .cmp-row { border-bottom: 1px solid rgba(255,255,255,.2) }
+html.th-blue .cp-gold { background: linear-gradient(125deg, #8A6510 0%, #E2B640 28%, rgba(255,255,255,.07) 46%, #D9A92E 66%, #A47A16 100%) }
+html.th-blue .f-tile { background: linear-gradient(125deg, #8A6510 0%, #E2B640 28%, rgba(255,255,255,.07) 46%, #D9A92E 66%, #A47A16 100%) }
+html.th-blue .f-tile-art { background: radial-gradient(circle at 50% 45%, #44596B 0%, var(--navy) 70%) }
+html.th-blue .pv-size { background: rgba(255,255,255,.07) }
+html.th-blue .pv-custom { background: rgba(255,255,255,.07) }
+html.th-blue .fs-hero { background: linear-gradient(125deg, #8A6510 0%, #E2B640 24%, rgba(255,255,255,.07) 42%, #D9A92E 62%, #A47A16 84%, #EBCB66 100%) }
+html.th-blue .fs-item { background: rgba(255,255,255,.07) }
+html.th-blue .fs-lock { border: 2px dashed rgba(255,255,255,.2) }
+html.th-blue .yt-frame { background: #2F7FC1 }
+html.th-blue .tw-steps { color: rgba(255,255,255,.78) }
+html.th-blue .tw-steps li span { background: rgba(255,255,255,.07); border: 1.5px solid rgba(255,255,255,.2) }
+html.th-blue .tw-opt small { color: rgba(255,255,255,.78) }
+html.th-blue .tw-legal { background: rgba(255,255,255,.07); color: rgba(255,255,255,.78) }
+html.th-blue .tw-sign { background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.2) }
+html.th-blue .vol-waiver { background: var(--navy-2, #44596B) }
+html.th-blue .vol-waiver .tw-legal { background: rgba(255,255,255,.07); color: rgba(255,255,255,.78) }
+html.th-blue .pa-tile { background: rgba(255,255,255,.07) }
+html.th-blue .pa-tier { color: rgba(255,255,255,.78) }
+html.th-blue .ptile { background: rgba(255,255,255,.07) }
+html.th-blue .pt-badge-f::before { background: #44596B }
+html.th-blue .home-store { background: rgba(255,255,255,.07) }
+html.th-blue .pcard { background: linear-gradient(160deg, #44596B 0%, #44596B 45%, #44596B 100%) }
+html.th-blue .hs-row .pt-pic { background: rgba(255,255,255,.07) }
+html.th-blue .pk { background: rgba(255,255,255,.07) }
+html.th-blue .sh-cats { background: rgba(255,255,255,.07) }
+html.th-blue .fc { background: rgba(255,255,255,.07) }
+html.th-blue .fc-head { background: rgba(255,255,255,.07) }
+html.th-blue .collection.coll-long { background: rgba(255,255,255,.07) }
+html.th-blue .fsx-hero { background: radial-gradient(120% 90% at 20% 30%, #3A4D5E 0%, #44596B 55%, #2F7FC1 100%) }
+html.th-blue .fsx-copy h1 em { background: linear-gradient(100deg, #FFE08A 0%, #B8773F 40%, rgba(255,255,255,.07) 55%, #D99E00 75%) }
+html.th-blue .mxn-form > span:first-child { color: rgba(255,255,255,.78) }
+html.th-blue .mxn-count span { color: rgba(255,255,255,.78) }
+html.th-blue .mxn-k { color: rgba(255,255,255,.78) }
+html.th-blue .mxr { background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.2) }
+html.th-blue .mxs-box { background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.2) }
+html.th-blue .mxs-dark span { color: rgba(255,255,255,.78) }
+html.th-blue .pp-hero { background: radial-gradient(90% 120% at 75% 30%, #44596B 0%, #44596B 45%, #44596B 100%) }
+html.th-blue .pp-bio { color: rgba(255,255,255,.78) }
+html.th-blue .pp-box { background: rgba(255,255,255,.07) }
+html.th-blue .pp-box > span { color: rgba(255,255,255,.78) }
+html.th-blue .pp-socs a { background: rgba(255,255,255,.07) }
+html.th-blue .pp-mates { background: linear-gradient(180deg, #44596B 0%, #2F7FC1 100%) }
+html.th-blue .tg-arrow { border: 1.5px solid rgba(255,255,255,.2); background: rgba(255,255,255,.07) }
+html.th-blue .mh-crest { background: rgba(255,255,255,.07) }
+html.th-blue .mx-headx { background: radial-gradient(120% 140% at 85% 0%, #44596B 0%, #3A4D5E 45%, var(--navy) 100%) }
+html.th-blue .mx-seg-ind { background: rgba(255,255,255,.07) }
+html.th-blue .mx-months { background: rgba(255,255,255,.07) }
+html.th-blue .mx-sync { background: rgba(255,255,255,.07) }
+html.th-blue .mc { background: rgba(255,255,255,.07) }
+html.th-blue .mc-crests { border-right: 1px solid rgba(255,255,255,.2) }
+html.th-blue .mc-venue { color: rgba(255,255,255,.78) }
+html.th-blue .mc-lg { border-left: 1px solid rgba(255,255,255,.2) }
+html.th-blue .mc-bot { border-top: 1px solid rgba(255,255,255,.2) }
+html.th-blue .mt-wrap { background: rgba(255,255,255,.07) }
+html.th-blue .mt td { border-top: 1px solid rgba(255,255,255,.2) }
+html.th-blue .mt tr.is-us td { background: rgba(255,255,255,.07) }
+@media (max-width: 860px) { html.th-blue .mc-crests { border-bottom: 1px solid rgba(255,255,255,.2) } }
+html.th-blue .nw-head { background: radial-gradient(120% 140% at 85% 0%, #44596B 0%, #3A4D5E 45%, var(--navy) 100%) }
+html.th-blue .tvh-pic { background: #2F7FC1 }
+html.th-blue .tv-ask-in { background: rgba(255,255,255,.07) }
+html.th-blue .tv-pic { background: #2F7FC1 }
+html.th-blue .tvu-line::before { background: rgba(255,255,255,.07) }
+html.th-blue .tv-player { background: #2F7FC1 }
+html.th-blue .hm-tabs { background: rgba(255,255,255,.07) }
+html.th-blue .kb-brand { border: 2px solid rgba(255,255,255,.2) }
+html.th-blue .fsx-card { background: rgba(255,255,255,.07) }
+html.th-blue .fsx-card-pic { background: rgba(255,255,255,.07) }
+html.th-blue .mh-info dt { color: rgba(255,255,255,.78) }
+html.th-blue .au { background: rgba(255,255,255,.07) }
+html.th-blue .au-f input, html.th-blue .au-f select { border: 1.5px solid rgba(255,255,255,.2) }
+html.th-blue .au-soc { border: 1.5px solid rgba(255,255,255,.2) }
+html.th-blue .au-apple { background: #2F7FC1; border-color: rgba(255,255,255,.2) }
+html.th-blue .au-apple:hover { background: #44596B }
+html.th-blue .au-hr { border-top: 1px solid rgba(255,255,255,.2) }
+html.th-blue .au-rules { border: 1px solid rgba(255,255,255,.2) }
+html.th-blue .au-i { border: 1.5px solid rgba(255,255,255,.2) }
+html.th-blue .au-more { border-bottom: 1px solid rgba(255,255,255,.2) }
+html.th-blue .mm-join { background: radial-gradient(120% 120% at 0% 0%, #44596B 0%, #3A4D5E 55%, #44596B 100%) }
+html.th-blue .mm-join li::before { background: repeating-linear-gradient(135deg, rgba(255,255,255,.07) 0 2px, transparent 2px 5px) }
+html.th-blue .mcx-crest { background: rgba(255,255,255,.07) }
+html.th-blue .mcx-video { background: #2F7FC1 }
+html.th-blue .mcx-big:hover { background: rgba(255,255,255,.07) }
+html.th-blue .mcx-side-feed { background: rgba(255,255,255,.07) }
+html.th-blue .mcx-ev { border-bottom: 1px solid var(--line-2, rgba(255,255,255,.2)) }
+html.th-blue .mcx-solo .mcx-ev { background: rgba(255,255,255,.07) }
+html.th-blue .mcx-empty { color: var(--muted, rgba(255,255,255,.78)) }
+html.th-blue .pw-screen { background: rgba(255,255,255,.07) }
+html.th-blue .pw-ui { color: #fff }
+html.th-blue .pw-pass { background: linear-gradient(160deg, #44596B 0%, #3A4D5E 70%) }
+html.th-blue .cpx-how { background: var(--pwbg, rgba(255,255,255,.07)) }
+html.th-blue .cpx-steps li { background: rgba(255,255,255,.07) }
+html.th-blue .cpx-steps span { color: rgba(255,255,255,.78) }
+html.th-blue .fdx-hero { background: var(--pwbg, rgba(255,255,255,.07)) }
+html.th-blue .fdx-hero-copy .lead { color: rgba(255,255,255,.78) }
+html.th-blue .clg-i { background: rgba(255,255,255,.07) }
+html.th-blue .clg-empty { border: 2px dashed rgba(255,255,255,.2); color: rgba(255,255,255,.78) }
+html.th-blue .drow-i { background: rgba(255,255,255,.07) }
+html.th-blue .pw-ui { background: rgba(255,255,255,.07) }
+html.th-blue .wp-tix { background: rgba(255,255,255,.07) }
+html.th-blue .wp-map { background: #3A4D5E }
+html.th-blue .wp-pin span { background: rgba(255,255,255,.07) }
+html.th-blue .wp-pin i { border: 3px solid rgba(255,255,255,.2) }
+html.th-blue .wp-ic svg { stroke: rgba(255,255,255,.2) }
+html.th-blue .v2-wt { background: rgba(255,255,255,.07) }
+html.th-blue .hx-tab:hover { border-color: rgba(255,255,255,.2) }
+html.th-blue .hx-feat { background: rgba(255,255,255,.07) }
+html.th-blue .hx-sum { color: rgba(255,255,255,.78) }
+html.th-blue .hx-date { color: rgba(255,255,255,.78) }
+html.th-blue .hx-nc { background: rgba(255,255,255,.07) }
+html.th-blue .hx-ign span { color: rgba(255,255,255,.78) }
+html.th-blue .hx-play { border: 1.5px solid rgba(255,255,255,.2) }
+html.th-blue .hx-gn span { color: rgba(255,255,255,.78) }
+html.th-blue .hx-kl p { color: rgba(255,255,255,.78) }
+html.th-blue .hx-mem { background: rgba(255,255,255,.07) }
+html.th-blue .v2-fwe { border-bottom: 4px solid rgba(255,255,255,.2) }
+html.th-blue .v2-pname { color: rgba(255,255,255,.78) }
+html.th-blue .v2-pname.big { color: rgba(255,255,255,.78) }
+html.th-blue .v2-cp { background: #2F7FC1 }
+html.th-blue .nx-filter { background: rgba(255,255,255,.07) }
+html.th-blue .nx-art { background: rgba(255,255,255,.07) }
+html.th-blue .nx-ab { background: linear-gradient(180deg, transparent 0, transparent min(26vh, 260px), rgba(255,255,255,.07) min(26vh, 260px)) }
+html.th-blue .nx-card { background: rgba(255,255,255,.07) }
+@media (max-width: 980px) { html.th-blue .nx-ab { background: linear-gradient(180deg, transparent 0, transparent 12vh, rgba(255,255,255,.07) 12vh) } }
+html.th-blue .mcv-frame { background: #2F7FC1 }
+html.th-blue .mcq-card-box { background: rgba(255,255,255,.07) }
+html.th-blue .tq-card { background: radial-gradient(120% 90% at 50% 20%, #44596B 0%, var(--blue) 40%, #3A4D5E 100%) }
+html.th-blue .tq-coach-f { color: rgba(255,255,255,.78) }
+html.th-blue .pp2 { background: radial-gradient(90% 120% at 75% 30%, #44596B 0%, var(--blue) 35%, #3A4D5E 100%) }
+html.th-blue .pp2-info { background: rgba(255,255,255,.07) }
+html.th-blue .tvh2-pi { border: 1.5px solid rgba(255,255,255,.2) }
+html.th-blue .tvx-d { color: rgba(255,255,255,.78) }
+html.th-blue .shx-menu { background: rgba(255,255,255,.07) }
+html.th-blue .shx-hero { background: rgba(255,255,255,.07) }
+html.th-blue .shx-colls { background: rgba(255,255,255,.07) }
+html.th-blue .shx-row { background: rgba(255,255,255,.07) }
+html.th-blue .shx-pp { background: rgba(255,255,255,.07) }
+html.th-blue .v2-pslot { color: rgba(255,255,255,.78) }
+html.th-blue .sty-sec { background: var(--cream, rgba(255,255,255,.07)) }
+html.th-blue .sty-sec:nth-of-type(odd) { background: rgba(255,255,255,.07) }
+html.th-blue .sty-txt p { color: var(--ink, #fff) }
+html.th-blue .sty-pic { background: rgba(255,255,255,.07) }
+html.th-blue .sty-part-pic.is-crest { background: var(--cream, rgba(255,255,255,.07)) }
+html.th-blue .sty-g { background: rgba(255,255,255,.07) }
+html.th-blue .hx-next { background: linear-gradient(115deg, #2F7FC1 0%, #44596B 38%, #3A4D5E 72%, #44596B 100%) }
+html.th-blue .ct-box { background: #44596B }
+html.th-blue .ct-faq { background: rgba(255,255,255,.07) }
+html.th-blue .mct-ev { background: rgba(255,255,255,.07) }
+html.th-blue .mct-ev small { color: rgba(255,255,255,.78) }
+html.th-blue .mct-row.mid .mct-note { color: rgba(255,255,255,.78) }
+html.th-blue .shx-badge.shx-sold { background: #44596B }
+html.th-blue .pv-nav { color: #fff }
+html.th-blue .pv-nav:hover { background: rgba(255,255,255,.07) }
+html.th-blue .pv-thumbs button[aria-current="true"] { border-color: rgba(255,255,255,.2) }
+html.th-blue .hx-stbody { background: rgba(255,255,255,.07) }
+html.th-blue .sty-two { background: rgba(255,255,255,.07) }
+html.th-blue .sty-two-tx p { color: var(--ink, #fff) }
+html.th-blue .sty-cb-bg.is-crest { background: radial-gradient(120% 90% at 70% 40%, #3A4D5E, var(--navy) 70%) }
+html.th-blue .sty-tab { color: var(--ink, #fff) }
+html.th-blue .sty-sl-crest { background: radial-gradient(90% 90% at 50% 40%, #3A4D5E, var(--navy)) }
+html.th-blue .sty-sl-box { background: rgba(255,255,255,.07) }
+html.th-blue .sty-sl-b { background: rgba(255,255,255,.07) }
+html.th-blue .fm-t.on { background: rgba(255,255,255,.07) }
+html.th-blue .fm-t:focus-visible { outline: 2px solid rgba(255,255,255,.2) }
+html.th-blue .fm-card { background: rgba(255,255,255,.07) }
+html.th-blue .nl-top { background: rgba(255,255,255,.07) }
+html.th-blue .nl-h { color: var(--du-blue, rgba(255,255,255,.78)) }
+html.th-blue .nl-tab:hover { color: var(--du-blue, rgba(255,255,255,.78)) }
+html.th-blue .nl-tab[aria-selected="true"] { border-bottom-color: var(--du-blue, rgba(255,255,255,.2)) }
+html.th-blue .nl-sort { background: rgba(255,255,255,.07); color: var(--du-blue, rgba(255,255,255,.78)) }
+html.th-blue .nl-sic { background: rgba(255,255,255,.07) }
+html.th-blue .nl-list { background: rgba(255,255,255,.07) }
+html.th-blue .tvh2-full { background: var(--navy-4, #44596B) }
+html.th-blue .tvh2-full .tvh2-media { background: var(--navy-4, #44596B) }
+html.th-blue .pp2-acts .pp2-all { border-color: rgba(255,255,255,.2) }
+html.th-blue .hx-ntag.hx-ntag-l { background: #2F7FC1 }
+html.th-blue .hx-iga { background: rgba(255,255,255,.07); color: #fff }
+html.th-blue .ft3-nl { background: rgba(255,255,255,.07); color: #fff; border-top: 1px solid rgba(255,255,255,.2) }
+html.th-blue .ft3-k { color: rgba(255,255,255,.78) }
+html.th-blue .ft3-nlh p { color: rgba(255,255,255,.78) }
+html.th-blue .ft3-in { background: rgba(255,255,255,.07); border: 1.5px solid rgba(255,255,255,.2) }
+html.th-blue .ft3-in button:hover { background: #2F7FC1 }
+html.th-blue .ft3-cons { color: rgba(255,255,255,.78) }
+html.th-blue .ft3-lg { background: rgba(255,255,255,.07) }
+html.th-blue .ft3-cols a:hover, html.th-blue .ft3-cols .as-link:hover { color: #fff }
+html.th-blue .ft3-up { border: 1.5px solid rgba(255,255,255,.2) }
+html.th-blue .ft3-up:hover { background: rgba(255,255,255,.07); color: rgba(255,255,255,.78) }
+html.th-blue .ft3-trk i { color: rgba(255,255,255,.78) }
+html.th-blue .nbx { background: rgba(255,255,255,.07) }
+html.th-blue .nbx::before { background: #2F7FC1 }
+html.th-blue .nb { background: #2F7FC1 }
+html.th-blue .nb-play { border: 2px solid rgba(255,255,255,.2) }
+html.th-blue .nbx-all { border-top: 2px solid rgba(255,255,255,.2); border-bottom: 2px solid rgba(255,255,255,.2); color: #fff }
+html.th-blue .nbx-all:hover { color: rgba(255,255,255,.78); border-color: rgba(255,255,255,.2) }
+html.th-blue .nbx { background: rgba(255,255,255,.07) }
+html.th-blue .hx-gap { border-top: clamp(28px, 4vw, 56px) solid rgba(255,255,255,.2) }
+html.th-blue .nh-hero { background: #2F7FC1 }
+html.th-blue .tvf2-len { color: rgba(255,255,255,.78) }
+html.th-blue .ms-lk { color: rgba(255,255,255,.78) }
+html.th-blue .ms-ls { background: rgba(255,255,255,.07); color: #fff }
+html.th-blue .mx-wdl { background: #3A4D5E }
+html.th-blue .mx-wdl.mx-D { background: #3A4D5E }
+html.th-blue .ms-nav { background: rgba(255,255,255,.07); border-bottom: 1px solid rgba(255,255,255,.2) }
+html.th-blue .ms-tab { color: rgba(255,255,255,.78) }
+html.th-blue .ms-tab:hover { color: #fff }
+html.th-blue .ms-tab.on { color: #fff; border-bottom-color: rgba(255,255,255,.2) }
+html.th-blue .ms-sync { border: 1px solid rgba(255,255,255,.2); color: #fff }
+html.th-blue .ms-sync:hover { border-color: rgba(255,255,255,.2); color: rgba(255,255,255,.78) }
+html.th-blue .ms-k { color: rgba(255,255,255,.78) }
+html.th-blue .ms-g { background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.2); color: #fff }
+html.th-blue a.ms-g:hover { color: #fff }
+html.th-blue .ms-g.is-next { background: #2F7FC1; border-color: rgba(255,255,255,.2) }
+html.th-blue .ms-gd { color: rgba(255,255,255,.78) }
+html.th-blue .ms-mh { color: rgba(255,255,255,.78) }
+html.th-blue .ms-allr { border-bottom: 2px solid rgba(255,255,255,.2); color: #fff }
+html.th-blue .ms-allr:hover { color: rgba(255,255,255,.78); border-color: rgba(255,255,255,.2) }
+html.th-blue .ms-rc { background: #2F7FC1 }
+html.th-blue .ms-rcg { color: rgba(255,255,255,.78) }
+html.th-blue .ms-tile { background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.2) }
+html.th-blue .ms-tile b { color: #fff }
+html.th-blue .ms-tile span { color: rgba(255,255,255,.78) }
+html.th-blue .ms-form { background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.2) }
+html.th-blue .ms-form > span { color: rgba(255,255,255,.78) }
+html.th-blue .ms-top { background: #2F7FC1 }
+html.th-blue .ms-top:hover { background: #44596B }
+html.th-blue .ms-hl .tvr { background: #2F7FC1 }
+html.th-blue .ms-ctao { border: 1.5px solid rgba(255,255,255,.2) }
+html.th-blue .ms-ctao:hover { background: rgba(255,255,255,.07); color: rgba(255,255,255,.78) }
+html.th-blue .mr-hero { background: #2F7FC1 }
+html.th-blue .mr-dot { background: rgba(255,255,255,.07) }
+html.th-blue .mr-when { color: rgba(255,255,255,.78) }
+html.th-blue .mr-cd span { color: rgba(255,255,255,.78) }
+html.th-blue .v2-btn.mr-ghost:hover { border-color: rgba(255,255,255,.2) }
+html.th-blue .mr-k2 { color: rgba(255,255,255,.78) }
+html.th-blue .mr-nav { background: rgba(255,255,255,.07); border-bottom: 1px solid rgba(255,255,255,.2) }
+html.th-blue .mr-tab { color: rgba(255,255,255,.78) }
+html.th-blue .mr-tab:hover { color: #fff }
+html.th-blue .mr-tab[aria-selected="true"] { border-bottom-color: rgba(255,255,255,.2) }
+html.th-blue .mr-sync { border: 1.5px solid rgba(255,255,255,.2); color: #fff }
+html.th-blue .mr-sync:hover { border-color: rgba(255,255,255,.2); color: rgba(255,255,255,.78) }
+html.th-blue .mr-months { background: rgba(255,255,255,.07); border-bottom: 1px solid rgba(255,255,255,.2) }
+html.th-blue .mr-m { border-right: 1px solid rgba(255,255,255,.2); background: rgba(255,255,255,.07); color: #fff }
+html.th-blue .mr-m.fut { background: rgba(255,255,255,.07); color: rgba(255,255,255,.78) }
+html.th-blue .mr-m.on { background: rgba(255,255,255,.07); color: rgba(255,255,255,.78) }
+html.th-blue .mr-dd { background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.2); color: #fff }
+html.th-blue .mr-dd span { color: rgba(255,255,255,.78) }
+html.th-blue .mr-row { border-bottom: 1px solid rgba(255,255,255,.2) }
+html.th-blue .mr-ci { border: 1px solid rgba(255,255,255,.2); background: rgba(255,255,255,.07); color: #fff }
+html.th-blue .mr-date { background: #2F7FC1 }
+html.th-blue .mr-meta { color: rgba(255,255,255,.78) }
+html.th-blue .mr-teams { color: #fff }
+html.th-blue a.mr-teams:hover .mr-tn { color: rgba(255,255,255,.78) }
+html.th-blue .mr-sc { color: rgba(255,255,255,.78) }
+html.th-blue .mr-sc.is-sc { color: #fff }
+html.th-blue .mr-sc.is-tbc { color: rgba(255,255,255,.78) }
+html.th-blue .mr-ib { border: 1.5px solid rgba(255,255,255,.2); background: rgba(255,255,255,.07); color: rgba(255,255,255,.78) }
+html.th-blue .mr-empty { color: rgba(255,255,255,.78) }
+html.th-blue .mt2-top { border-bottom: 1px solid rgba(255,255,255,.2) }
+html.th-blue .mt2-id p { color: rgba(255,255,255,.78) }
+html.th-blue .mt2-wrap { background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.2) }
+html.th-blue .mt2 th { color: #fff }
+html.th-blue .mt2 td { border-bottom: 1px solid rgba(255,255,255,.2) }
+html.th-blue .mt2 tbody tr:nth-child(even) { background: rgba(255,255,255,.07) }
+html.th-blue .mt2 .sep { border-left: 1px solid rgba(255,255,255,.2) }
+html.th-blue .mt2-eq { color: rgba(255,255,255,.78) }
+html.th-blue .mt2-ini { background: #2F7FC1 }
+html.th-blue .mt2 tr.is-us { background: rgba(255,255,255,.07) !important }
+html.th-blue .mt2 tr.is-line td { border-bottom: 2px dashed rgba(255,255,255,.2) }
+html.th-blue .mt2-key { color: rgba(255,255,255,.78) }
+html.th-blue .mcp-list li { border-bottom: 1px solid var(--line2, rgba(255,255,255,.2)) }
+html.th-blue .mcp-list li span { color: var(--muted, rgba(255,255,255,.78)) }
+html.th-blue .mcr-meta { color: var(--muted, rgba(255,255,255,.78)) }
+html.th-blue .nl-stick { background: rgba(255,255,255,.07); border-bottom: 1px solid rgba(255,255,255,.2) }
+html.th-blue .th-crest { background: rgba(255,255,255,.07) }
+html.th-blue .hx-sec2 { background: rgba(255,255,255,.07) }
+html.th-blue .hx-sbox { background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.2) }
+html.th-blue .hx-stt th { color: rgba(255,255,255,.78) }
+html.th-blue .hx-stt tr + tr td { border-top: 1px solid rgba(255,255,255,.2) }
+html.th-blue .hx-stt tr.me td { background: rgba(255,255,255,.07) }
+html.th-blue .hx-sfull { border-top: 1px solid rgba(255,255,255,.2); color: rgba(255,255,255,.78) }
+html.th-blue .hx-slmeta { color: rgba(255,255,255,.78) }
+html.th-blue body.du-dark { background: #44596B }
+html.th-blue body.pg-matches { background: rgba(255,255,255,.07) }
+html.th-blue .th-hero { background-color: #2F7FC1 }
+html.th-blue .th-next .th-crest { background: rgba(255,255,255,.07) }
+html.th-blue .mr-row.lr { background: rgba(255,255,255,.07) }
+html.th-blue .mr-row.lr.is-live { background: rgba(255,255,255,.07) }
+html.th-blue .lr-ha { color: rgba(255,255,255,.78) }
+html.th-blue .lr-main { border-left: 1px solid rgba(255,255,255,.2) }
+html.th-blue .lr-teams { color: #fff }
+html.th-blue .lr-t.us { color: rgba(255,255,255,.78) }
+html.th-blue .lr-note { color: rgba(255,255,255,.78) }
+html.th-blue .lr-meta { color: #fff }
+html.th-blue .lr-comp { color: rgba(255,255,255,.78) }
+html.th-blue .lr-foot { border-top: 1px solid rgba(255,255,255,.2) }
+html.th-blue .lr-mc { color: #fff }
+html.th-blue .mr-tab { color: #fff }
+html.th-blue .mr-tab:hover { color: rgba(255,255,255,.78) }
+html.th-blue .mr-tab[aria-selected="true"] { border-bottom-color: rgba(255,255,255,.2) }
+html.th-blue .mr-ib:hover { background: rgba(255,255,255,.07); color: #fff }
+html.th-blue .mr-sync:hover { color: #fff }
+html.th-blue .ft3-in { border-bottom: 1.5px solid rgba(255,255,255,.2) }
+html.th-blue .ft3-in:focus-within { border-bottom-color: rgba(255,255,255,.2) }
+html.th-blue .hh-dh { background: #2F7FC1 }
+html.th-blue .hh-db .hh-sub { background: #44596B }
+html.th-blue .hh-db .hh-sub a { color: rgba(255,255,255,.78) }
+html.th-blue .hh-spons { background: rgba(255,255,255,.07) }
+html.th-blue .hh-tcta { border: 1.5px solid rgba(255,255,255,.2) }
+html.th-blue .tb-links a[aria-current="page"] { border-bottom-color: rgba(255,255,255,.2) }
+html.th-blue body.du-dark .bg-white { background: #44596B !important }
+html.th-blue body.du-dark .chip { background: #44596B !important; border: 1px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .card { background: #44596B !important }
+html.th-blue body.du-dark .badge-blue { background: #44596B !important }
+html.th-blue body.du-dark .input, html.th-blue body.du-dark .field input, html.th-blue body.du-dark .field select, html.th-blue body.du-dark .field textarea { background: #44596B !important }
+html.th-blue body.du-dark .notice-ok { background: #44596B !important; color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .notice-warn { background: #44596B !important; color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .notice-err { background: #44596B !important }
+html.th-blue body.du-dark .lang-menu { background: #44596B !important }
+html.th-blue body.du-dark .lang-menu button:hover, html.th-blue body.du-dark .lang-menu button[aria-current="true"] { background: #44596B !important }
+html.th-blue body.du-dark .news-card { background: #44596B !important }
+html.th-blue body.du-dark .news-card .thumb { background: #44596B !important }
+html.th-blue body.du-dark .match-card { background: #44596B !important }
+html.th-blue body.du-dark .popover { background: #44596B !important }
+html.th-blue body.du-dark .popover a:hover { background: #44596B !important }
+html.th-blue body.du-dark .standings tr.is-us td { background: #44596B !important }
+html.th-blue body.du-dark .modal { background: #44596B !important }
+html.th-blue body.du-dark .modal-close { background: #44596B !important }
+html.th-blue body.du-dark .drawer { background: #44596B !important }
+html.th-blue body.du-dark .partners-wall { background: #44596B !important }
+html.th-blue body.du-dark .auth { background: #44596B !important }
+html.th-blue body.du-dark .auth-fields input { background: #44596B !important; border: 1.5px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .auth-or::before, html.th-blue body.du-dark .auth-or::after { background: #44596B !important }
+html.th-blue body.du-dark .auth-google { background: #44596B !important; border: 1.5px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .auth-legal { border-top: 1px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .peek-hero { background: #44596B !important }
+html.th-blue body.du-dark .peek-caption { background: #44596B !important }
+html.th-blue body.du-dark .collection { background: #44596B !important }
+html.th-blue body.du-dark .collection .tag { background: #44596B !important }
+html.th-blue body.du-dark .countdown { background: #44596B !important }
+html.th-blue body.du-dark .story-open { background: #44596B !important }
+html.th-blue body.du-dark .xmas .site-footer .watermark { color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .mx-min { color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .ev-us { background: #44596B !important }
+html.th-blue body.du-dark .mx-fx { background: #44596B !important }
+html.th-blue body.du-dark .mx-fx-when { background: #44596B !important }
+html.th-blue body.du-dark .mx-white { background: #44596B !important }
+html.th-blue body.du-dark .mx-vid { background: #44596B !important }
+html.th-blue body.du-dark .cp-box { background: #44596B !important }
+html.th-blue body.du-dark .cp-chip { background: #44596B !important }
+html.th-blue body.du-dark .cmp { background: #44596B !important }
+html.th-blue body.du-dark .cmp-row { border-bottom: 1px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .fd-sum { background: #44596B !important }
+html.th-blue body.du-dark .pimg { background: #44596B !important }
+html.th-blue body.du-dark .pv-pics { background: #44596B !important }
+html.th-blue body.du-dark .pv-thumbs button { background: #44596B !important }
+html.th-blue body.du-dark .pv-size { background: #44596B !important }
+html.th-blue body.du-dark .pv-custom { background: #44596B !important }
+html.th-blue body.du-dark .fs-item { background: #44596B !important }
+html.th-blue body.du-dark .fs-lock { background: #44596B !important }
+html.th-blue body.du-dark .tw { background: #44596B !important }
+html.th-blue body.du-dark .tw-steps { background: #44596B !important; color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .tw-steps li span { background: #44596B !important; border: 1.5px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .tw-who { background: #44596B !important }
+html.th-blue body.du-dark .tw-opt:has(input:checked) { background: #44596B !important }
+html.th-blue body.du-dark .tw-opt small { color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .tw-legal { background: #44596B !important }
+html.th-blue body.du-dark .tw-sign { background: #44596B !important; border: 1px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .tw-total { background: #44596B !important }
+html.th-blue body.du-dark .vol-waiver .tw-legal { background: #44596B !important }
+html.th-blue body.du-dark .ts-soon { border: 2px dashed rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .cream-sec { background: #44596B !important }
+html.th-blue body.du-dark .pa-tile { background: #44596B !important }
+html.th-blue body.du-dark .pa-tier { color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .ptile { background: #44596B !important }
+html.th-blue body.du-dark .pt-pic { background: #44596B !important }
+html.th-blue body.du-dark .pt-fnote { color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .home-store { background: #44596B !important }
+html.th-blue body.du-dark .pc-flagwrap { background: #44596B !important }
+html.th-blue body.du-dark .hs-row .pt-pic { background: #44596B !important }
+html.th-blue body.du-dark .pk { background: #44596B !important }
+html.th-blue body.du-dark .pk-pic { background: #44596B !important }
+html.th-blue body.du-dark .sh-cats { background: #44596B !important }
+html.th-blue body.du-dark .sh-cat-pic { background: #44596B !important }
+html.th-blue body.du-dark .fc { background: #44596B !important }
+html.th-blue body.du-dark .fc-head { background: #44596B !important }
+html.th-blue body.du-dark .fc-pic { background: #44596B !important }
+html.th-blue body.du-dark .pc-code { background: #44596B !important }
+html.th-blue body.du-dark .collection.coll-long { background: #44596B !important }
+html.th-blue body.du-dark .fsx-feature-pic, html.th-blue body.du-dark .fsx-card-pic { background: #44596B !important }
+html.th-blue body.du-dark .fsx-sizes button { background: #44596B !important }
+html.th-blue body.du-dark .mxr { background: #44596B !important; border: 1px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .mxr-time { background: #44596B !important }
+html.th-blue body.du-dark .mxs-box { background: #44596B !important; border: 1px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .pp-flag { background: #44596B !important }
+html.th-blue body.du-dark .pp-box { background: #44596B !important }
+html.th-blue body.du-dark .pp-box > span { color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .pp-socs a { background: #44596B !important }
+html.th-blue body.du-dark .tg-arrow { background: #44596B !important; border: 1.5px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .mh-crest { background: #44596B !important }
+html.th-blue body.du-dark .mx-seg-ind { background: #44596B !important }
+html.th-blue body.du-dark .mx-months { background: #44596B !important }
+html.th-blue body.du-dark .mx-months button { border-right: 1px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .mx-months button[aria-selected="true"] { background: #44596B !important }
+html.th-blue body.du-dark .mx-select select { background: #44596B !important }
+html.th-blue body.du-dark .mx-sync { background: #44596B !important }
+html.th-blue body.du-dark .mc { background: #44596B !important }
+html.th-blue body.du-dark .mc-crests { border-right: 1px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .mc-lg { border-left: 1px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .mc-bot { border-top: 1px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .mt-wrap { background: #44596B !important }
+html.th-blue body.du-dark .mt td { border-top: 1px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .mt tr.is-us td { background: #44596B !important }
+html.th-blue body.du-dark .mc-crests { border-bottom: 1px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .nw-pill[aria-selected="true"] { background: #44596B !important; border-color: rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .nw-filter select { background: #44596B !important }
+html.th-blue body.du-dark .nw-card { background: #44596B !important }
+html.th-blue body.du-dark .tvh-dots button[aria-current="true"]::after { background: #44596B !important }
+html.th-blue body.du-dark .tv-tag-new { background: #44596B !important }
+html.th-blue body.du-dark .tv-ask-in { background: #44596B !important }
+html.th-blue body.du-dark .tvu-line::before { background: #44596B !important }
+html.th-blue body.du-dark .hm-tabs { background: #44596B !important }
+html.th-blue body.du-dark .kb-brand { border: 2px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .fsx-card { background: #44596B !important }
+html.th-blue body.du-dark .fsx-card-pic { background: #44596B !important }
+html.th-blue body.du-dark .au { background: #44596B !important }
+html.th-blue body.du-dark .au-left { background: #44596B !important }
+html.th-blue body.du-dark .au-l { background: #44596B !important }
+html.th-blue body.du-dark .au-f input, html.th-blue body.du-dark .au-f select { background: #44596B !important }
+html.th-blue body.du-dark .au-f select { background: #44596B !important }
+html.th-blue body.du-dark .au-or::before, html.th-blue body.du-dark .au-or::after { background: #44596B !important }
+html.th-blue body.du-dark .au-soc { background: #44596B !important }
+html.th-blue body.du-dark .au-soc:hover { background: #44596B !important }
+html.th-blue body.du-dark .au-hr { border-top: 1px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .au-rules { border: 1px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .au-more { border-bottom: 1px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .au-left { background: #44596B !important }
+html.th-blue body.du-dark .pop-x { border: 2px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .pop-x:hover { background: #44596B !important }
+html.th-blue body.du-dark .mcx-crest { background: #44596B !important }
+html.th-blue body.du-dark .mcx-tabs button[aria-selected="true"] { background: #44596B !important; border-color: rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .mcx-big:hover { background: #44596B !important }
+html.th-blue body.du-dark .mcx-side-feed { background: #44596B !important }
+html.th-blue body.du-dark .mcx-ev { border-bottom: 1px solid var(--line-2, rgba(255,255,255,.2)) !important }
+html.th-blue body.du-dark .mcx-solo .mcx-ev { background: #44596B !important }
+html.th-blue body.du-dark .pw-screen { background: #44596B !important }
+html.th-blue body.du-dark .pw-bar { color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .pw-dots { color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .pw-qr { background: #44596B !important }
+html.th-blue body.du-dark .cpx-steps li { background: #44596B !important }
+html.th-blue body.du-dark .cpx-steps span { color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .fdx-hero-copy .gold { color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .fdx-shop { background: #44596B !important }
+html.th-blue body.du-dark .clg-i { background: #44596B !important }
+html.th-blue body.du-dark .clg-empty { color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .drow-i { background: #44596B !important }
+html.th-blue body.du-dark .pw-ui { background: #44596B !important }
+html.th-blue body.du-dark .wp-tix { background: #44596B !important }
+html.th-blue body.du-dark .wp-pin span { background: #44596B !important }
+html.th-blue body.du-dark .wp-pin i { border: 3px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .v2-lt { background: #44596B !important }
+html.th-blue body.du-dark .v2-wt { background: #44596B !important }
+html.th-blue body.du-dark .hx-tab:hover { border-color: rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .hx-cdlive { color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .hx-feat { background: #44596B !important }
+html.th-blue body.du-dark .hx-date { color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .hx-nc { background: #44596B !important }
+html.th-blue body.du-dark .hx-ign span { color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .hx-play { border: 1.5px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .hx-kc img, html.th-blue body.du-dark .hx-kc video { background: #44596B !important }
+html.th-blue body.du-dark .hx-mem { background: #44596B !important }
+html.th-blue body.du-dark .v2-nl { background: #44596B !important }
+html.th-blue body.du-dark .v2-nlr input { background: #44596B !important }
+html.th-blue body.du-dark .v2-fwe { border-bottom: 4px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .v2-pname { color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .v2-langs .chip[aria-pressed="true"] { background: #44596B !important; border-color: rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .nx-pill:hover { border-color: rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .nx-pill[aria-selected="true"] { background: #44596B !important; border-color: rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .nx-filter { background: #44596B !important }
+html.th-blue body.du-dark .nx-list { background: #44596B !important }
+html.th-blue body.du-dark .nx-art { background: #44596B !important }
+html.th-blue body.du-dark .nx-card { background: #44596B !important }
+html.th-blue body.du-dark .mcq { background: #44596B !important }
+html.th-blue body.du-dark .mcq-card-box { background: #44596B !important }
+html.th-blue body.du-dark .mcq-form { background: #44596B !important }
+html.th-blue body.du-dark .mcq-pic { background: #44596B !important }
+html.th-blue body.du-dark .mcq-chip { background: #44596B !important }
+html.th-blue body.du-dark .tq-body { background: #44596B !important }
+html.th-blue body.du-dark .tq-flag { background: #44596B !important }
+html.th-blue body.du-dark .pp2-flag { background: #44596B !important }
+html.th-blue body.du-dark .pp2-info { background: #44596B !important }
+html.th-blue body.du-dark .pp2-mates { background: #44596B !important }
+html.th-blue body.du-dark .tvh2-pi { border: 1.5px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .tvh2-dots button[aria-current="true"] span { background: #44596B !important }
+html.th-blue body.du-dark .v2 #main { background: #44596B !important }
+html.th-blue body.du-dark .shx-menu { background: #44596B !important }
+html.th-blue body.du-dark .shx-hero { background: #44596B !important }
+html.th-blue body.du-dark .shx-colls { background: #44596B !important }
+html.th-blue body.du-dark .shx-coll { background: #44596B !important }
+html.th-blue body.du-dark .shx-row { background: #44596B !important }
+html.th-blue body.du-dark .shx-pp { background: #44596B !important }
+html.th-blue body.du-dark .v2-pslot { color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .sty-sec:nth-of-type(odd) { background: #44596B !important }
+html.th-blue body.du-dark .sty-pic { background: #44596B !important }
+html.th-blue body.du-dark .sty-g { background: #44596B !important }
+html.th-blue body.du-dark .ct-faq { background: #44596B !important }
+html.th-blue body.du-dark .mct { background: #44596B !important }
+html.th-blue body.du-dark .mct-ev { background: #44596B !important }
+html.th-blue body.du-dark .mct-ev small { color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .mct-row.mid .mct-note { color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .mct-ic { background: #44596B !important }
+html.th-blue body.du-dark .pv-nav:hover { background: #44596B !important }
+html.th-blue body.du-dark .pv-thumbs button { background: #44596B !important }
+html.th-blue body.du-dark .hx-stbody { background: #44596B !important }
+html.th-blue body.du-dark .sty-two { background: #44596B !important }
+html.th-blue body.du-dark .sty-sl-box { background: #44596B !important }
+html.th-blue body.du-dark .sty-sl-b { background: #44596B !important }
+html.th-blue body.du-dark .fm-t.on { background: #44596B !important }
+html.th-blue body.du-dark .fm-t:focus-visible { outline: 2px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .fm-card { background: #44596B !important }
+html.th-blue body.du-dark .nl-top { background: #44596B !important }
+html.th-blue body.du-dark .nl-sort { background: #44596B !important }
+html.th-blue body.du-dark .nl-sic { background: #44596B !important }
+html.th-blue body.du-dark .nl-list { background: #44596B !important }
+html.th-blue body.du-dark .nl-vid { background: #44596B !important }
+html.th-blue body.du-dark .pp2-acts .pp2-all { border-color: rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .hx-iga { background: #44596B !important }
+html.th-blue body.du-dark .ft3-nl { background: #44596B !important; border-top: 1px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .ft3-nlh p { color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .ft3-in { background: #44596B !important }
+html.th-blue body.du-dark .ft3-cons { color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .ft3-ok { color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .ft3-lg { background: #44596B !important }
+html.th-blue body.du-dark .ft3-up { border: 1.5px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .ft3-up:hover { background: #44596B !important }
+html.th-blue body.du-dark .nbx { background: #44596B !important }
+html.th-blue body.du-dark .nb-play { border: 2px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .nbx { background: #44596B !important }
+html.th-blue body.du-dark .hx-gap { border-top: clamp(28px, 4vw, 56px) solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .ms-ls { background: #44596B !important }
+html.th-blue body.du-dark .ms-nav { background: #44596B !important; border-bottom: 1px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .ms-tab { color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .ms-tools .mx-select select { background: #44596B !important; border: 1px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .ms-sync { border: 1px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .ms-g { background: #44596B !important; border: 1px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .ms-gd { color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .ms-tile { background: #44596B !important; border: 1px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .ms-tile b.ms-w { color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .ms-tile span { color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .ms-form { background: #44596B !important; border: 1px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .ms-form > span { color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .ms-ctao { border: 1.5px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .ms-ctao:hover { background: #44596B !important }
+html.th-blue body.du-dark .mr-dot { background: #44596B !important }
+html.th-blue body.du-dark .mr-nav { background: #44596B !important; border-bottom: 1px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .mr-tab { color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .mr-sync { border: 1.5px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .mr-months { background: #44596B !important; border-bottom: 1px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .mr-m { background: #44596B !important; border-right: 1px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .mr-m.fut { background: #44596B !important }
+html.th-blue body.du-dark .mr-m.on { background: #44596B !important }
+html.th-blue body.du-dark .mr-dd { background: #44596B !important; border: 1px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .mr-dd span { color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .mr-row { border-bottom: 1px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .mr-ci { background: #44596B !important; border: 1px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .mr-meta { color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .mr-sc.is-tbc { color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .mr-ib { background: #44596B !important }
+html.th-blue body.du-dark .mr-empty { color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .mt2-top { border-bottom: 1px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .mt2-id p { color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .mt2-wrap { background: #44596B !important; border: 1px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .mt2 td { border-bottom: 1px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .mt2 tbody tr:nth-child(even) { background: #44596B !important }
+html.th-blue body.du-dark .mt2 .sep { border-left: 1px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .mt2-up { color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .mt2-dn { color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .mt2 tr.is-us { background: #44596B !important }
+html.th-blue body.du-dark .mt2-key { color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .tq-head .nx-pill[aria-selected="true"] { background: #44596B !important }
+html.th-blue body.du-dark .mct-tabs button[aria-selected="true"] { background: #44596B !important; border-color: rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .mcp-list li { border-bottom: 1px solid var(--line2, rgba(255,255,255,.2)) !important }
+html.th-blue body.du-dark .nl-stick { background: #44596B !important; border-bottom: 1px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .th-crest { background: #44596B !important }
+html.th-blue body.du-dark .hx-sec2 { background: #44596B !important }
+html.th-blue body.du-dark .hx-sbox { background: #44596B !important; border: 1px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .hx-stt th { color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .hx-stt tr + tr td { border-top: 1px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .hx-stt tr.me td { background: #44596B !important }
+html.th-blue body.du-dark .hx-sfull { border-top: 1px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .hx-slmeta { color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark { background: linear-gradient(180deg, #44596B 0%, #2F7FC1 100%) fixed }
+html.th-blue body.du-dark .v2-btn-p, html.th-blue body.du-dark .btn-gold, html.th-blue body.du-dark .btn-primary { border: 1px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .v2-footer, html.th-blue body.du-dark .v2-ft { background: #2F7FC1 !important }
+html.th-blue body.du-dark #main button.lift { background: #44596B !important }
+html.th-blue body.du-dark .cpx-how { background: #44596B !important }
+html.th-blue body.du-dark #main section[style*="background:#fff"], html.th-blue body.du-dark .mtn { background: #44596B !important }
+html.th-blue body.du-dark .hx-stbody { background: #44596B !important }
+html.th-blue body.du-dark .hx-social { background: rgba(255,255,255,.07) !important; color: #fff !important }
+html.th-blue body.du-dark .hx-social .hx-ign b, html.th-blue body.du-dark .hx-social .v2-h2 { color: #fff !important }
+html.th-blue body.du-dark .hx-social .hx-ign span { color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .hx-social .hx-igav { background: rgba(255,255,255,.07) !important }
+html.th-blue body.du-dark .hx-social .hx-iga { color: #fff !important; background: rgba(255,255,255,.07) !important }
+html.th-blue body.du-dark .hx-social .v2-btn-d, html.th-blue body.du-dark .hx-social .v2-btn { border: 1px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark #main section.hx-stsec table, html.th-blue body.du-dark #main section.hx-stsec th, html.th-blue body.du-dark #main section.hx-stsec td { color: #fff !important }
+html.th-blue body.du-dark #main section.hx-stsec tr.me td, html.th-blue body.du-dark #main section.hx-stsec tr.is-us td { background: #2F7FC1 !important }
+html.th-blue body.du-dark #main section.hx-stsec .hx-sttitle, html.th-blue body.du-dark #main section.hx-stsec h2, html.th-blue body.du-dark #main section.hx-stsec h3 { color: #fff !important }
+html.th-blue body.du-dark #main section.hx-stsec .hx-sttab[aria-selected="true"], html.th-blue body.du-dark #main section.hx-stsec .hx-sttab.on { background: #2F7FC1 !important; border-color: rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark #main section.hx-stsec a, html.th-blue body.du-dark #main section.hx-stsec .link { color: #fff !important }
+html.th-blue body.du-dark section.v2-nl { background: #2F7FC1 !important }
+html.th-blue body.du-dark .hx-social a.v2-more:hover { color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark section.ft3-nl { background: #2F7FC1 !important }
+html.th-blue body.du-dark .nbx-bar.hx-foot button, html.th-blue body.du-dark .nbx-bar.hx-foot .hx-arr, html.th-blue body.du-dark .nbx-bar.hx-foot [class*="arrow"] { border-color: rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .nbx-bar.hx-foot button:hover { background: #2F7FC1 !important }
+html.th-blue body.du-dark .nbx-bar.hx-foot a.v2-more, html.th-blue body.du-dark .nbx-bar.hx-foot .nbx-all { color: #fff !important }
+html.th-blue body.du-dark .nbx-bar.hx-foot a.v2-more:hover { color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .mr-row .mr-meta, html.th-blue body.du-dark .mr-row .mr-meta span { color: #fff !important }
+html.th-blue body.du-dark .mr-row .mr-meta span:last-child { color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .mr-row .mr-tn, html.th-blue body.du-dark .mr-row .mr-sc.is-sc { color: #fff !important }
+html.th-blue body.du-dark .mr-row .mr-sc { color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .mr-row .mr-ci { background: rgba(255,255,255,.07) !important }
+html.th-blue body.du-dark .mr-row .mr-date, html.th-blue body.du-dark .mr-row .mr-date.is-past { background: #2F7FC1 !important }
+html.th-blue body.du-dark .mr-row .mr-ib { background: rgba(255,255,255,.07) !important; border: 1.5px solid rgba(255,255,255,.2) !important; color: #fff !important }
+html.th-blue body.du-dark .mr-row .mr-ib:hover { background: #2F7FC1 !important }
+html.th-blue body.du-dark .th-next .th-nk { color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .th-next .th-nt, html.th-blue body.du-dark .th-next .th-vs, html.th-blue body.du-dark .th-next .th-nw, html.th-blue body.du-dark .th-next .mr-cd b, html.th-blue body.du-dark .th-next .mcx-cd b { color: #fff !important }
+html.th-blue body.du-dark .th-next .mr-cd span, html.th-blue body.du-dark .th-next .mcx-cd small { color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .th-next .th-crest { background: rgba(255,255,255,.07) }
+html.th-blue body.du-dark .th-next .v2-btn-p { background: #2F7FC1 !important; border-color: rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .th-next .v2-btn-p:hover { border-color: rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .th-next .v2-btn:not(.v2-btn-p) { border: 1.5px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .th-next .v2-btn:not(.v2-btn-p):hover { background: #2F7FC1 !important }
+html.th-blue body.du-dark .mt2 thead tr { background: #44596B !important }
+html.th-blue body.du-dark .mt2 th { color: rgba(255,255,255,.78) !important }
+html.th-blue body .hh-spons, html.th-blue body.du-dark .hh-spons { background: rgba(255,255,255,.07) !important }
+html.th-blue body.du-dark .mr-row { background: rgba(255,255,255,.07) !important; color: #fff !important }
+html.th-blue body.du-dark .mr-row:hover { background: rgba(255,255,255,.07) !important }
+html.th-blue body.du-dark .mr-row .mr-meta, html.th-blue body.du-dark .mr-row .mr-meta span { color: #fff !important }
+html.th-blue body.du-dark .mr-row .mr-meta span:last-child { color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .mr-row .mr-ci { background: rgba(255,255,255,.07) !important; border: 1px solid rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .mr-row .mr-ib { background: rgba(255,255,255,.07) !important; border: 1.5px solid rgba(255,255,255,.2) !important; color: rgba(255,255,255,.78) !important }
+html.th-blue body.du-dark .mt2 tr.is-us td.nm, html.th-blue body.du-dark .mt2 tr.is-us td.pts { color: #fff !important }
+html.th-blue body.du-dark .th-hero .th-next, html.th-blue body.du-dark .th-hero .mcx-panel.th-next { background: #3A4D5E !important }
+html.th-blue .mr-sync { background: rgba(255,255,255,.07) !important }
+html.th-blue .mr-sync:hover, html.th-blue .nl-sort:hover, html.th-blue .nl-sort:focus-within { background: rgba(255,255,255,.07) !important }
+html.th-blue .cookie { background: #44596B !important }
+html.th-blue .nbx::before { background: rgba(255,255,255,.07) !important }
+html.th-blue body.du-dark .hx-games { background: #44596B !important }
+html.th-blue .hh-sheet > section:not(.hx-next) { background-color: #44596B }
+html.th-blue .ft-sec { background: #44596B !important }
+html.th-blue .ft-card { background: #44596B }
+html.th-blue .ft-when { color: rgba(255,255,255,.78) }
+html.th-blue .ft-s.vs { color: rgba(255,255,255,.78) }
+html.th-blue .ft-ini { background: #3A4D5E }
+html.th-blue .mch { background: #2F7FC1 }
+html.th-blue .mtl-b { background: rgba(255,255,255,.07); color: #fff }
+html.th-blue .mct-bar { background: rgba(255,255,255,.07); border-bottom: 1px solid rgba(255,255,255,.2) }
+html.th-blue .mct-tabs button[aria-selected="true"] { border-bottom-color: rgba(255,255,255,.2) }
+html.th-blue .lnp-title { color: #fff }
+html.th-blue .lnp-team small { color: rgba(255,255,255,.78) }
+html.th-blue .lnp-h { color: rgba(255,255,255,.78) }
+html.th-blue .lnp-p { background: rgba(255,255,255,.07) }
+html.th-blue .lnp-nm b { color: #fff }
+html.th-blue .lnp-evs { color: #fff }
+html.th-blue .lnp-coach { color: rgba(255,255,255,.78) }
+html.th-blue .mt2 th { color: rgba(255,255,255,.78) !important }
+html.th-blue .mt2 td { border-bottom: 1px solid rgba(255,255,255,.2) !important; color: #fff }
+html.th-blue .mt2 tr.is-us, html.th-blue .mt2 tr.is-us td { color: rgba(255,255,255,.78) !important }
+html.th-blue .mt2 tr.is-us td.nm, html.th-blue .mt2 tr.is-us td.pts { color: rgba(255,255,255,.78) !important }
+html.th-blue .mt2 tbody tr:hover td { background: rgba(255,255,255,.07) !important }
+html.th-blue .lnp-p { background: rgba(255,255,255,.07) !important }
+html.th-blue .tq-card { background: radial-gradient(120% 90% at 50% 20%, #3A4D5E 0%, #44596B 45%, #3A4D5E 100%) !important }
+html.th-blue .pp3 { background: #2F7FC1 }
+html.th-blue .pp3-facts dt { color: rgba(255,255,255,.78) }
+html.th-blue .pp3-ig { border: 1.5px solid rgba(255,255,255,.2) }
+html.th-blue .pp3-dp { background: #3A4D5E }
+html.th-blue .mpl { background: rgba(255,255,255,.07); color: #fff }
+html.th-blue .mpl-tx p { color: rgba(255,255,255,.78) }
+html.th-blue .mpl-facts div { border-top: 2px solid rgba(255,255,255,.2) }
+html.th-blue .mpl-facts dt { color: rgba(255,255,255,.78) }
+html.th-blue body .ft3-in:focus-within { border-bottom-color: rgba(255,255,255,.2) !important }
+html.th-blue .mtl-b { background: rgba(255,255,255,.07) !important }
+html.th-blue .mtl-ev.a .mtl-b::after { border-top-color: rgba(255,255,255,.2) }
+html.th-blue .mtl-ev.b .mtl-b::after { border-bottom-color: rgba(255,255,255,.2) }
+html.th-blue .mtl-ic { stroke: rgba(255,255,255,.2) }
+html.th-blue .mtl-ev::before { border: 3px solid rgba(255,255,255,.2) }
+html.th-blue .ft-venue { color: rgba(255,255,255,.78) }
+html.th-blue .ft-cd span { color: rgba(255,255,255,.78) }
+html.th-blue .ft-th { color: rgba(255,255,255,.78) }
+html.th-blue body .ft3-in:focus-within { border-bottom-color: rgba(255,255,255,.2) !important }
+html.th-blue body.du-dark .ft3-in:focus-within { border-bottom-color: rgba(255,255,255,.2) !important }
+html.th-blue .spx-ph { background: #3A4D5E }
+html.th-blue .ps { background: rgba(255,255,255,.07); color: #fff }
+html.th-blue .ps-k { border-bottom: 1px solid rgba(255,255,255,.2) }
+html.th-blue .ps-k div { border-right: 1px solid rgba(255,255,255,.2) }
+html.th-blue .ps-k b { color: rgba(255,255,255,.78) }
+html.th-blue .ps-k small { color: rgba(255,255,255,.78) }
+html.th-blue .ps-h { color: #fff }
+html.th-blue .ps-t th { color: rgba(255,255,255,.78); border-bottom: 1px solid rgba(255,255,255,.2) }
+html.th-blue .ps-t td { border-bottom: 1px solid rgba(255,255,255,.2) }
+html.th-blue .ps-empty { color: rgba(255,255,255,.78) }
+@media (max-width: 760px) { html.th-blue .ps-k div { border-bottom: 1px solid rgba(255,255,255,.2) } }
+html.th-blue .mdg, html.th-blue .fq, html.th-blue .pk { background: rgba(255,255,255,.07); color: #fff }
+html.th-blue .mdg-h, html.th-blue .pk-h { color: #fff }
+html.th-blue .mdg-venue { border: 1px solid rgba(255,255,255,.2) }
+html.th-blue .mdg-pin::after { border-top-color: rgba(255,255,255,.2) }
+html.th-blue .mdg-k { color: rgba(255,255,255,.78) }
+html.th-blue .mdg-vt p { color: rgba(255,255,255,.78) }
+html.th-blue .mdg-box { border: 1px solid rgba(255,255,255,.2) }
+html.th-blue .mdg-box p, html.th-blue .mdg-box li { color: rgba(255,255,255,.78) }
+html.th-blue .mdg-ic { background: rgba(255,255,255,.07) }
+html.th-blue .mdg-ic svg { stroke: rgba(255,255,255,.2) }
+html.th-blue .mdg-tl { border-top: 3px solid rgba(255,255,255,.2) }
+html.th-blue .mdg-tl li::before { background: rgba(255,255,255,.07); border: 3px solid rgba(255,255,255,.2) }
+html.th-blue .mdg-tl span { color: rgba(255,255,255,.78) }
+html.th-blue .mdg-games li { border-bottom: 1px solid rgba(255,255,255,.2) }
+html.th-blue .mdg-gd { color: rgba(255,255,255,.78) }
+html.th-blue .mdg-games span:not(.mdg-gd) { color: rgba(255,255,255,.78) }
+html.th-blue .mdg-watch { background: #2F7FC1 }
+html.th-blue .mdg-watch p { color: rgba(255,255,255,.78) }
+@media (max-width: 860px) { html.th-blue .mdg-tl { border-left: 3px solid rgba(255,255,255,.2) } }
+html.th-blue .fq-cats button[aria-selected="true"] { border-left-color: rgba(255,255,255,.2) }
+html.th-blue .fq-q { border-bottom: 1px solid rgba(255,255,255,.2) }
+html.th-blue .fq-q summary { color: #fff }
+html.th-blue .fq-q summary::after { color: rgba(255,255,255,.78) }
+html.th-blue .fq-q p { color: rgba(255,255,255,.78) }
+html.th-blue .fq-help { background: rgba(255,255,255,.07) }
+html.th-blue .fq-help span { color: rgba(255,255,255,.78) }
+@media (max-width: 760px) { html.th-blue .fq-cats { border-bottom: 1px solid rgba(255,255,255,.2) } }
+@media (max-width: 760px) { html.th-blue .fq-cats button[aria-selected="true"] { border-bottom-color: rgba(255,255,255,.2) } }
+html.th-blue .pk-lg { border: 1px solid rgba(255,255,255,.2) }
+html.th-blue .pk-ft small { color: rgba(255,255,255,.78) }
+html.th-blue .pk-ft .v2-more { color: #fff }
+html.th-blue .pk-c { border: 1px solid rgba(255,255,255,.2); background: rgba(255,255,255,.07); color: #fff }
+html.th-blue .pk-c i { border-bottom: 1px solid rgba(255,255,255,.2) }
+html.th-blue .pk-fonts > div { border: 1px solid rgba(255,255,255,.2) }
+html.th-blue .pk-fonts small { color: rgba(255,255,255,.78) }
+html.th-blue .pk-bio { background: rgba(255,255,255,.07) }
+html.th-blue .pk-bio p { color: rgba(255,255,255,.78) }
+html.th-blue .nf { background: #2F7FC1 }
+html.th-blue .nf-pitch { background: repeating-linear-gradient(90deg, #44596B 0 120px, #44596B 120px 240px) }
+html.th-blue .nf-p { color: rgba(255,255,255,.78) }
+html.th-blue .h2h { background: rgba(255,255,255,.07); color: #fff }
+html.th-blue .h2h-sum { background: rgba(255,255,255,.07) }
+html.th-blue .h2h-n b { color: rgba(255,255,255,.78) }
+html.th-blue .h2h-n small { color: rgba(255,255,255,.78) }
+html.th-blue .h2h-list li { border-bottom: 1px solid rgba(255,255,255,.2) }
+html.th-blue .h2h-d { color: rgba(255,255,255,.78) }
+html.th-blue .h2h-list .v2-more { color: #fff }
+html.th-blue .h2h-none { color: rgba(255,255,255,.78) }
+html.th-blue .mdg-wx { border: 1px solid rgba(255,255,255,.2) }
+html.th-blue .mdg-wxr { color: rgba(255,255,255,.78) }
+html.th-blue .mdg-wxr b { color: #fff }
+html.th-blue .mdg-wxn { color: rgba(255,255,255,.78) }
+html.th-blue .cal { background: rgba(255,255,255,.07); color: #fff }
+html.th-blue .cal-nav .v2-ic { border: 1.5px solid rgba(255,255,255,.2) }
+html.th-blue .cal-f button[aria-selected="true"] { border-color: rgba(255,255,255,.2) }
+html.th-blue .cal-dot { background: #2F7FC1 }
+html.th-blue .cal-dot.event, html.th-blue .cal-chip.event, html.th-blue .cal-tag.event { background: #2F7FC1 }
+html.th-blue .cal-dot.training, html.th-blue .cal-chip.training, html.th-blue .cal-tag.training { background: #3A4D5E }
+html.th-blue .cal-dot.all { background: conic-gradient(#44596B 0 33%, #F2C230 0 66%, #2F7FC1 0) }
+html.th-blue .cal-d.today .cal-n { background: #2F7FC1 }
+html.th-blue .tiers { background: rgba(255,255,255,.07); color: #fff }
+html.th-blue .tiers-h p { color: rgba(255,255,255,.78) }
+html.th-blue .tier { border: 1px solid rgba(255,255,255,.2); background: rgba(255,255,255,.07) }
+html.th-blue .tier.on { border-color: rgba(255,255,255,.2) }
+html.th-blue .tier-k { color: rgba(255,255,255,.78) }
+html.th-blue .fund-t h2 { color: #fff }
+html.th-blue .fund-bar i { background: #2F7FC1 }
+html.th-blue .fund .v2-btn-p { background: #2F7FC1 !important; border-color: rgba(255,255,255,.2) !important }
+html.th-blue .fund .v2-btn-p:hover { border-color: rgba(255,255,255,.2) !important }
+html.th-blue .hh-sres { background: rgba(255,255,255,.07) }
+html.th-blue .hh-sres a { color: #fff }
+html.th-blue .hh-sres a:hover, html.th-blue .hh-sres a:focus-visible { background: rgba(255,255,255,.07) }
+html.th-blue .hh-sres small { color: rgba(255,255,255,.78) }
+html.th-blue .hh-snone { color: rgba(255,255,255,.78) }
+html.th-blue .wp { background: rgba(255,255,255,.07); color: #fff }
+html.th-blue .wp-ph { border: 6px solid rgba(255,255,255,.2); background: #2F7FC1 }
+html.th-blue .wp-c figcaption small { color: rgba(255,255,255,.78) }
+html.th-blue .wp-tip { color: rgba(255,255,255,.78) }
+html.th-blue body .fund .fund-t h2 { color: #fff !important }
+html.th-blue body .fund .v2-btn.v2-btn-p, html.th-blue body #main .fund .v2-btn.v2-btn-p { background: #2F7FC1 !important; border-color: rgba(255,255,255,.2) !important }
+html.th-blue .mr-chip[aria-pressed="true"] { border-color: rgba(255,255,255,.2) }
+html.th-blue .rc-h { color: #fff }
+html.th-blue .rc { background: rgba(255,255,255,.07); color: #fff }
+html.th-blue .rc-k { color: rgba(255,255,255,.78) }
+html.th-blue .rc-s { color: rgba(255,255,255,.78) }
+html.th-blue .ts { border: 1px solid rgba(255,255,255,.2); background: rgba(255,255,255,.07); color: #fff }
+html.th-blue .ts-k { color: rgba(255,255,255,.78) }
+html.th-blue .ts-l li { border-top: 1px solid rgba(255,255,255,.2) }
+html.th-blue .ts-r { color: rgba(255,255,255,.78) }
+html.th-blue .ts-l li:first-child .ts-g { color: rgba(255,255,255,.78) }
+html.th-blue .ts-none { color: rgba(255,255,255,.78) }
+html.th-blue .lr-note2 { color: rgba(255,255,255,.78) }
+html.th-blue .pk-d svg { stroke: rgba(255,255,255,.2) }
+html.th-blue .mph { background: rgba(255,255,255,.07); color: #fff }
+html.th-blue .mph-n { color: rgba(255,255,255,.78) }
+html.th-blue .mph-i { background: rgba(255,255,255,.07) }
+html.th-blue .pv2 { background: #2F7FC1 }
+html.th-blue .shr { border-top: 1px solid rgba(255,255,255,.2) }
+html.th-blue .shr-k { color: rgba(255,255,255,.78) }
+html.th-blue .shr-b { border: 1.5px solid rgba(255,255,255,.2); background: rgba(255,255,255,.07); color: #fff }
+html.th-blue .sp-bar i { background: rgba(255,255,255,.07) }
+html.th-blue .tdy { background: rgba(255,255,255,.07); color: #fff }
+html.th-blue .tdy-l::before { background: rgba(255,255,255,.07) }
+html.th-blue .tdy-s:last-child .tdy-dot { background: #2F7FC1 }
+html.th-blue .tdy-time { color: rgba(255,255,255,.78) }
+html.th-blue .tdy-x { color: rgba(255,255,255,.78) }
+html.th-blue .vr { background: rgba(255,255,255,.07); color: #fff; border: 1.5px solid rgba(255,255,255,.2) }
+html.th-blue .vr.on { border-color: rgba(255,255,255,.2) }
+html.th-blue .vr-ic { background: rgba(255,255,255,.07); color: rgba(255,255,255,.78) }
+html.th-blue .vr-pick { border: 1.5px solid rgba(255,255,255,.2) }
+html.th-blue .vr.on .vr-pick { background: rgba(255,255,255,.07); border-color: rgba(255,255,255,.2); color: rgba(255,255,255,.78) }
+html.th-blue .vr-w { color: rgba(255,255,255,.78) }
+html.th-blue .stl { background: rgba(255,255,255,.07); color: #fff }
+html.th-blue .stl-l::before { background: rgba(255,255,255,.07) }
+html.th-blue .stl-i.is-next .stl-dot { background: rgba(255,255,255,.07); border: 2px dashed rgba(255,255,255,.2) }
+html.th-blue .stl-d { color: rgba(255,255,255,.78) }
+html.th-blue .stl-pic { background: rgba(255,255,255,.07) }
+html.th-blue .stl-x { color: rgba(255,255,255,.78) }
+html.th-blue .sfd { background: rgba(255,255,255,.07); color: #fff }
+html.th-blue .sfd-c { background: rgba(255,255,255,.07) }
+html.th-blue .sfd-r { color: rgba(255,255,255,.78) }
+html.th-blue .hon, html.th-blue body .hh-sheet > section.hon { background: #2F7FC1 !important }
+html.th-blue .hn-bar { background: rgba(255,255,255,.07) }
+html.th-blue .hn-body { background: #2F7FC1 }
+html.th-blue.du-first::before { background: #2F7FC1 }
+html.th-blue #duIntro { background: #2F7FC1 }
+html.th-blue .dui-f { stroke: var(--ink, rgba(255,255,255,.2)) }
+html.th-blue body .cpx-how.cpx-solo { background: rgba(255,255,255,.07) }
+html.th-blue .pk2 { background: rgba(255,255,255,.07); color: #fff }
+html.th-blue .pk2-dark { background: #2F7FC1 }
+html.th-blue .pk2-col { background: #44596B }
+html.th-blue .wp2 { background: #2F7FC1 }
+html.th-blue .wp2-bar { background: #2F7FC1 }
+html.th-blue .wp2-dev[aria-checked="true"] { background: #44596B; border-color: rgba(255,255,255,.55) }
+html.th-blue .wp2-pv { background: #44596B; border: 4px solid rgba(255,255,255,.2) }
+html.th-blue body .tb-links a[aria-current="page"]::after { background: rgba(255,255,255,.07) }
+html.th-blue body .hx-igav { background: rgba(255,255,255,.07) }
+html.th-blue .svl-ic { background: #44596B }
+html.th-blue .du-staffbar { background: #2F7FC1 }
+html.th-blue body.auth-page { background: #2F7FC1 }
+html.th-blue body .au-split.au-v2 { background: #2F7FC1 }
+html.th-blue body .au-v2 .au-right { background: #2F7FC1 }
+html.th-blue body .au-v2 .au-f .au-l { background: #2F7FC1 }
+html.th-blue body .au-v2 .au-f input { background: #44596B }
+html.th-blue body .au-v2 .au-f input:focus { border-color: rgba(255,255,255,.55) }
+html.th-blue body .au-v2 .au-btn { background: #44596B !important; border: 1.5px solid rgba(255,255,255,.55) !important }
+html.th-blue body.auth-page .au-staff { background: #44596B }
+html.th-blue body.auth-page .au { background: #2F7FC1 }
+html.th-blue .acc-back { background: linear-gradient(135deg, #44596B, #3A4D5E) }
+html.th-blue .acc-back.fc { border-color: rgba(255,255,255,.2) }
+html.th-blue .acc-pi { background: #44596B }
+@media (max-width: 760px) { html.th-blue body .hh-sheet > .hx-next { background: #44596B !important } }
+@media (max-width: 760px) { html.th-blue .hx-dots i.on { background: rgba(255,255,255,.07) } }
+@media (max-width: 760px) { html.th-blue .ft3-nlf .ft3-in input { background: #44596B !important } }
+@media (max-width: 760px) { html.th-blue .ft3-nlf .ft3-in input:focus { border-color: rgba(255,255,255,.55) !important } }
+html.th-blue body.v2 .v2-nl { background: #44596B !important }
+html.th-blue body.v2 .v2-nlr input { background: #44596B !important }
+html.th-blue body.v2 .v2-fwe { border-bottom: 4px solid rgba(255,255,255,.2) !important }
+html.th-blue body.v2 .ft3-nl { background: #44596B !important; border-top: 1px solid rgba(255,255,255,.2) !important }
+html.th-blue body.v2 .ft3-nlh p { color: rgba(255,255,255,.78) !important }
+html.th-blue body.v2 .ft3-in { background: #44596B !important }
+html.th-blue body.v2 .ft3-cons { color: rgba(255,255,255,.78) !important }
+html.th-blue body.v2 .ft3-ok { color: rgba(255,255,255,.78) !important }
+html.th-blue body.v2 .ft3-lg { background: #44596B !important }
+html.th-blue body.v2 .ft3-up { border: 1.5px solid rgba(255,255,255,.2) !important }
+html.th-blue body.v2 .ft3-up:hover { background: #44596B !important }
+html.th-blue body.v2 .v2-footer, html.th-blue body.v2 .v2-ft { background: #2F7FC1 !important }
+html.th-blue body.v2 section.v2-nl { background: #2F7FC1 !important }
+html.th-blue body.v2 section.ft3-nl { background: #2F7FC1 !important }
+html.th-blue body.v2 .ft3-in:focus-within { border-bottom-color: rgba(255,255,255,.2) !important }
+html.th-blue body.pg-news .nbx { background: #44596B !important }
+html.th-blue body.pg-news .nb-play { border: 2px solid rgba(255,255,255,.2) !important }
+html.th-blue body.pg-news .nbx { background: #44596B !important }
+html.th-blue body.pg-news .nbx-bar.hx-foot button, html.th-blue body.pg-news .nbx-bar.hx-foot .hx-arr, html.th-blue body.pg-news .nbx-bar.hx-foot [class*="arrow"] { border-color: rgba(255,255,255,.2) !important }
+html.th-blue body.pg-news .nbx-bar.hx-foot button:hover { background: #2F7FC1 !important }
+html.th-blue body.pg-news .nbx-bar.hx-foot a.v2-more, html.th-blue body.pg-news .nbx-bar.hx-foot .nbx-all { color: #fff !important }
+html.th-blue body.pg-news .nbx-bar.hx-foot a.v2-more:hover { color: rgba(255,255,255,.78) !important }
+html.th-blue body.pg-news .nx-more2 .nx-more-h { color: #fff !important }
+html.th-blue body .mcp-d { color: rgba(255,255,255,.78) }
+html.th-blue body .mcp-m { color: #fff }
+html.th-blue .jx { background: #44596B }
+html.th-blue .jx-n svg { stroke: rgba(255,255,255,.2) }
+html.th-blue .jx-play { border: 1.5px solid rgba(255,255,255,.2) }
+html.th-blue .jx-pic { background: #44596B }
+html.th-blue #duIntro { background: radial-gradient(120% 90% at 50% 40%, #44596B 0%, #2F7FC1 62%) !important }
+html.th-blue .hh-qk .hh-qkm svg { stroke: rgba(255,255,255,.2) }
+@media (max-width: 760px) { html.th-blue body .hh-sheet > .hx-next { background: #2F7FC1 !important } }
+@media (max-width: 760px) { html.th-blue body .hx-next .hx-mc { background: #44596B !important; border: 2px solid rgba(255,255,255,.55) !important } }
+@media (max-width: 760px) { html.th-blue body .hx-next .hx-mc .hx-ntag { background: #44596B !important } }
+@media (max-width: 760px) { html.th-blue body .hx-next .hx-mc .hx-msub { color: rgba(255,255,255,.78) !important } }
+@media (max-width: 760px) { html.th-blue .hx-dots i { background: rgba(255,255,255,.07) !important } }
+@media (max-width: 760px) { html.th-blue body.du-dark .hx-next .hx-mc, html.th-blue body.du-dark .hx-next .hx-mc.next { border: 2px solid rgba(255,255,255,.55) !important } }
+@media (max-width: 760px) { html.th-blue body .hx-igring { background: conic-gradient(from 200deg, #F2C230, #44596B, #44596B, #F2C230) } }
+@media (max-width: 760px) { html.th-blue body .hx-igring .hx-igav { background: rgba(255,255,255,.07); border: 3px solid rgba(255,255,255,.2) } }
+@media (max-width: 760px) { html.th-blue body .hx-igh .hx-ign b { color: #fff } }
+@media (max-width: 760px) { html.th-blue body .hx-igh .hx-ign > span { color: rgba(255,255,255,.78) } }
+@media (max-width: 760px) { html.th-blue body .hx-igst b { color: #fff } }
+@media (max-width: 760px) { html.th-blue body .hx-igst small { color: rgba(255,255,255,.78) } }
+@media (max-width: 760px) { html.th-blue body .hx-igh > a.hx-igf { border-color: rgba(255,255,255,.2) !important } }
+@media (max-width: 760px) { html.th-blue body .hx-igh > a.hx-igf:active { background: #44596B !important; border-color: rgba(255,255,255,.55) !important } }
+@media (max-width: 760px) { html.th-blue body .hx-igw .hx-iga { background: rgba(255,255,255,.07) !important; color: rgba(255,255,255,.78) !important } }
+@media (max-width: 760px) { html.th-blue body .tq-gh { background: rgba(255,255,255,.07); color: rgba(255,255,255,.78) !important } }
+@media (max-width: 760px) { html.th-blue body .tq-card { background: linear-gradient(160deg, rgba(255,255,255,.07) 0%, rgba(255,255,255,.07) 100%) !important; color: #fff !important } }
+@media (max-width: 760px) { html.th-blue body .tq-card .tq-no { color: #fff !important } }
+@media (max-width: 760px) { html.th-blue body .tq-card .tq-first { color: rgba(255,255,255,.78) !important } }
+@media (max-width: 760px) { html.th-blue body .tq-card .tq-last { color: #fff !important } }
+@media (max-width: 760px) { html.th-blue body .tq-card .tq-role { color: rgba(255,255,255,.78) !important } }
+@media (max-width: 760px) { html.th-blue body .pp3 { background: #44596B !important } }
+@media (max-width: 760px) { html.th-blue body .pp3-pic { background: #44596B } }
+@media (max-width: 760px) { html.th-blue body .pp3-pickb { background: #44596B } }
+html.th-blue .sx { background: #2F7FC1 }
+html.th-blue .sx-grain { background: radial-gradient(120% 80% at 50% 40%, rgba(12,14,17,0) 0%, rgba(12,14,17,.75) 100%), linear-gradient(to bottom, rgba(12,14,17,.4), rgba(12,14,17,0) 30%, rgba(12,14,17,0) 70%, #2F7FC1) }
+html.th-blue .sx-frame { border: 6px solid rgba(255,255,255,.2); background: #44596B }
+html.th-blue .sx-crestf { background: #44596B }
+html.th-blue .sx-pp { background: #44596B }
+html.th-blue .sx-part p, html.th-blue .sx-vals p, html.th-blue .sx-col p { color: rgba(255,255,255,.78) }
+html.th-blue .sx-vi svg { color: #fff }
+html.th-blue .sx-fdp { border: 3px solid rgba(255,255,255,.2); background: #44596B }
+html.th-blue .sx-g { border: 4px solid rgba(255,255,255,.2) }
+html.th-blue .sx-nav a:hover, html.th-blue .sx-nav a.on { border: 2px solid rgba(255,255,255,.2) }
+@media (max-width: 760px) { html.th-blue .sx-nav a.on { color: #fff } }
+@media (max-width: 760px) { html.th-blue body .tq-card { background: radial-gradient(110% 80% at 70% 30%, #3A4D5E 0%, #44596B 45%, #3A4D5E 100%) !important } }
+html.th-blue body .jx:hover .nb-btn, html.th-blue body .jx:focus-visible .nb-btn { border-color: rgba(255,255,255,.2) !important }
+html.th-blue body .hh-hero { background: radial-gradient(120% 90% at 50% 30%, #44596B 0%, #3A4D5E 55%, #2F7FC1 100%) }
+html.th-blue body .tq-pic, html.th-blue body .pp3-pic, html.th-blue body .tq-coach-pic, html.th-blue body .nb, html.th-blue body .jx, html.th-blue body .hx-igt, html.th-blue body .tvx, html.th-blue body .tvx-pic, html.th-blue body .th-hero, html.th-blue body .mch, html.th-blue body .sx-frame, html.th-blue body .sx-g, html.th-blue body .nx-ah, html.th-blue body .spx-ph { background-color: #3A4D5E }
+html.th-blue body .jx:not(:has(img, video)), html.th-blue body .nb:not(:has(img, video)), html.th-blue body .hx-igt:not(:has(img, video)) { background: linear-gradient(150deg, #44596B 0%, #3A4D5E 100%) }
+html.th-blue body .sx-bg:empty, html.th-blue body .sx-bg.no-pic { background: radial-gradient(110% 80% at 50% 40%, #3A4D5E 0%, #2F7FC1 100%) }
+html.th-blue .hh-up { border: 1.5px solid rgba(255,255,255,.2) }
+html.th-blue .hh-up::before { background: rgba(255,255,255,.07) }
+html.th-blue .mtn { background: rgba(255,255,255,.07); border-top: 1px solid rgba(255,255,255,.2) }
+html.th-blue .mtn-big { color: var(--hh-tx, rgba(255,255,255,.78)) }
+html.th-blue .mtn-t { color: var(--hh-tx, rgba(255,255,255,.78)) }
+html.th-blue .mtn-d { color: var(--hh-tx, rgba(255,255,255,.78)) }
+html.th-blue .mtn-d figcaption { color: rgba(255,255,255,.78) }
+html.th-blue .mtn-foot { color: var(--hh-tx, rgba(255,255,255,.78)) }
+html.th-blue .mtn-co { color: rgba(255,255,255,.78) }
+html.th-blue .mtn-who { color: rgba(255,255,255,.78) }
+html.th-blue body.hh .hh-up { border: 1.5px solid rgba(255,255,255,.2) }
+html.th-blue .mtn-six { color: rgba(255,255,255,.78) }
+html.th-blue .mtn-sg svg path { stroke: rgba(255,255,255,.2) }
+html.th-blue .mtn-214 { color: var(--hh-tx, rgba(255,255,255,.78)) }
+html.th-blue .mtn-214 figcaption { color: rgba(255,255,255,.78) }

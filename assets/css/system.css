@@ -2025,3 +2025,22 @@ html.hh-scrolled body .hh-up { opacity: 0 !important; pointer-events: none !impo
   html body .pp3-in { padding-top: calc(var(--tb-h, 64px) + clamp(56px, 12vh, 110px)) !important; gap: 22px !important; }
   html body .pp3-name { margin: 8px 0 10px !important; }
 }
+
+/* ===== Round 22 — News page boxes: Portrait / Landscape keep their shape; hover like the Home news ===== */
+html body .jx-t { background-image: none !important; }
+html body .jx-grid > .jx.jx-w { grid-row: span 1 !important; aspect-ratio: 10 / 7 !important; }
+html body .jx-grid > .jx:not(.jx-w) { aspect-ratio: 5 / 7 !important; }
+html body .jx .jx-btn { align-self: flex-start; margin-top: 6px; min-width: 150px; height: 44px; font-size: 16px; }
+html body .jx:hover .nb-btn, html body .jx:focus-visible .nb-btn { background: #44596B !important; border-color: #44596B !important; color: #fff !important; }
+html body .jx:hover > img, html body .jx:hover > video { transform: scale(1.05); }
+@media (max-width: 760px) {
+  html body .jx .jx-btn { display: none; }
+  html body .jx-grid > .jx:not(.jx-w) { aspect-ratio: 5 / 8 !important; }
+  html body .jx-grid > .jx.jx-w { aspect-ratio: 1 / 1 !important; }
+}
+
+/* ===== Round 23 — no placeholder pictures: empty picture spots show the club colours ===== */
+html body .hh-hero { background: radial-gradient(120% 90% at 50% 30%, #44596B 0%, #24313D 55%, #0C0E11 100%); }
+html body .tq-pic, html body .pp3-pic, html body .tq-coach-pic, html body .nb, html body .jx, html body .hx-igt, html body .tvx, html body .tvx-pic, html body .th-hero, html body .mch, html body .sx-frame, html body .sx-g, html body .nx-ah, html body .spx-ph { background-color: #2E3F4E; }
+html body .jx:not(:has(img, video)), html body .nb:not(:has(img, video)), html body .hx-igt:not(:has(img, video)) { background: linear-gradient(150deg, #44596B 0%, #24313D 100%); }
+html body .sx-bg:empty, html body .sx-bg.no-pic { background: radial-gradient(110% 80% at 50% 40%, #24313D 0%, #0C0E11 100%); }

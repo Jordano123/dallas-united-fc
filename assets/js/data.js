@@ -15,7 +15,7 @@ window.DU = window.DU || {};
   });
 
   DU.DEFAULTS = {
-    version: 43,
+    version: 44,
     settings: {
       clubName: 'Dallas United FC', shortName: 'DU', runningManUrl: '', runningManName: 'Running Man', runningManYear: '2028', league: 'MPL', leagueShort: 'MPL', leagueDivision: '', leagueFull: 'Metroplex Premier League', leagueUrl: '', stadium: 'Home field (to be announced)', upslUrl: 'https://division1.upsl.com/standings/', upslConf: '',
       address: '1200 Main Street, Dallas, TX 75201', email: 'hello@dallasunitedfc.com', phone: '(214) 555-0199',

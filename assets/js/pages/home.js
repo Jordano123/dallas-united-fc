@@ -127,6 +127,29 @@
       <div class="mtn-sgs">${sigBlock(H.sigImg, sigSVG, H.sigRole)}${H.sig2On === false ? '' : sigBlock(H.sigImg2, sigSVG2, H.sigRole2)}</div></div>
       <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="mtn-mb" x="-20%" y="-5%" width="140%" height="110%" color-interpolation-filters="sRGB"><feGaussianBlur id="mtn-bl" stdDeviation="0 0"/></filter></svg></section>`;
   };
+    // Admin: show the league ranking next to the Player spotlight (and drop the Fixtures & table section)
+  const spotRank = (H.spotRank === true || (H.spotRank !== false && document.documentElement.classList.contains('th-blue'))) && on('standings');
+  const homeRank = () => {
+  const rows = [...(d.table.league.rows || [])].sort((x, y) => (y.pts - x.pts) || ((y.gf - y.ga) - (x.gf - x.ga)) || (y.gf - x.gf));
+  let top = rows.slice(0, 5); const mi = rows.findIndex((r) => r.us); if (mi > 4) top = [...rows.slice(0, 4), rows[mi]];
+  const code = (name, f) => (name === 'Dallas United' ? 'DU' : (f && f.oppShort) || String(name).split(/\s+/).map((w) => w[0]).join('').slice(0, 3).toUpperCase());
+  const fxOf = (name) => d.fixtures.find((g) => g.opp === name);
+  const crestRow = (r) => (r.us ? DU.ourCrest('ft-tc') : fxOf(r.name) ? DU.oppCrest(fxOf(r.name), 'ft-tc') : `<span class="ft-tc ft-ini">${esc(code(r.name))}</span>`);
+  const lr = DU.lastResult(d), nx = DU.nextFixture(d); const st0 = d.settings || {};
+  const lg = esc(st0.leagueFull || st0.league || 'Metroplex Premier League');
+  const card = (f, done) => { if (!f) return ''; const [a, b] = DU.teams(f), [x1, x2] = DU.score(f);
+    const when = `${DU.dt(f.date).toLocaleDateString(DU.locale(), { day: '2-digit', month: '2-digit', year: '2-digit' })} · ${DU.fmtTime(f.time)}`;
+    return `<div class="ft-card"><div class="ft-top"><h3 class="ft-k">${done ? DU.x('ft.last', 'Last match') : DU.x('ft.next', 'Next match')}</h3><span class="ft-lg">${/^league$/i.test(DU.compName(f.comp)) || f.comp === 'League' ? lg : esc(DU.compName(f.comp))}</span></div>
+      <span class="ft-when">${esc(when)}</span>
+      <div class="ft-m"><b class="ft-c">${esc(code(a, f))}</b>${DU.crestFor(a, f, 'ft-cr')}<b class="ft-s${done ? '' : ' vs'}">${done ? `${esc(x1)} - ${esc(x2)}` : 'VS'}</b>${DU.crestFor(b, f, 'ft-cr')}<b class="ft-c">${esc(code(b, f))}</b></div>
+      ${done ? '' : DU.cdHTML(f).replace('mr-cd mch-cd', 'mr-cd ft-cd')}
+      ${f.venue ? `<span class="ft-venue">${esc(f.venue)}</span>` : ''}
+      ${on('matchCentre') ? `<a class="v2-btn v2-btn-p ft-btn" href="match-centre.html?id=${encodeURIComponent(f.id)}">${done ? DU.x('ft.report', 'Match report') : tr('c.matchCentre')}</a>` : ''}</div>`; };
+  const tbl = `<div class="ft-card ft-tbl"><div class="ft-top"><h3 class="ft-k">${DU.x('ft.rankH', 'Ranking')}</h3><span class="ft-lg">${lg}</span></div><div class="ft-th"><span>#</span><span></span><span>${DU.x('ft.team', 'Team')}</span><span>${DU.x('ft.pts', 'PTS')}</span></div><ol>${top.map((r) => `<li class="${r.us ? 'us' : ''}"><span class="ft-p">${rows.indexOf(r) + 1}</span>${crestRow(r)}<span class="ft-n">${esc(code(r.name, fxOf(r.name)))}</span><b class="ft-pts">${r.pts}</b></li>`).join('')}</ol></div>`;
+  return { tbl, sec: `<section class="v2-sec ft-sec"><div class="v2-wrap">
+    <div class="ft-head"><h2 class="v2-big">${DU.x('ft.h', 'Fixtures & table')}</h2><div class="ft-links"><a class="v2-btn v2-btn-o" href="matches.html">${DU.x('ft.cal', 'Calendar')} ›</a><a class="v2-btn v2-btn-o" href="matches.html?tab=table">${DU.x('ft.rank', 'Ranking')} ›</a></div></div>
+    <div class="ft-grid">${card(lr, true)}${card(nx, false)}${tbl}</div></div></section>` };
+  };
   main.innerHTML = `
 ${hhOn ? hhHero() + '<div class="hh-sheet" id="hhSheet">' : ''}
 ${heroBox ? `<section class="hx-hero"><div class="v2-wrap">${heroBox}</div></section>` : ''}
@@ -163,7 +186,8 @@ ${on('team') && (d.spotlight || {}).on !== false ? (() => {
         ${q ? `<blockquote class="spx-q">“${esc(q)}”</blockquote>` : ''}
         <div class="spx-st">${st.map(([v, k]) => `<div><b>${esc(v)}</b><small>${k}</small></div>`).join('')}</div>
         <div class="spx-act"><a class="v2-btn v2-btn-p" href="team.html?p=${encodeURIComponent(p.id)}">${DU.x('tq.profile', 'Player profile')} ›</a>${list.length > 1 ? `<button type="button" class="v2-ic spx-prev" aria-label="${DU.x('spx.prev', 'Previous player')}">‹</button><button type="button" class="v2-ic spx-next" aria-label="${DU.x('spx.next', 'Next player')}">›</button><span class="spx-dots">${list.slice(0, 12).map((_, j) => `<i class="${j === i ? 'on' : ''}"></i>`).join('')}</span>` : ''}</div></div></div>`; };
-  return `<section class="spx" data-spx aria-roledescription="carousel" aria-label="${DU.x('spx.k', 'Player spotlight')}">${list.map(slide).join('')}</section>`;
+  const spxSec = `<section class="spx" data-spx aria-roledescription="carousel" aria-label="${DU.x('spx.k', 'Player spotlight')}">${list.map(slide).join('')}</section>`;
+  return spotRank ? `<div class="spx-duo">${spxSec}<aside class="spx-rank">${homeRank().tbl}<a class="v2-more" href="matches.html?tab=table">${DU.sv('right')}${DU.x('ft.fullT', 'Full table')}</a></aside></div>` : spxSec;
 })() : ''}
 ${on('dutv') && vids.length ? `
   <section class="v2-sec hx-dark" data-slider>${H.tvImg ? `<span class="hx-bg${bgk}">${pic(H.tvImg)}</span>` : ''}
@@ -185,27 +209,7 @@ ${on('support') && d.donationCfg && d.donationCfg.homeOn !== false ? (() => {
     <div class="fund-bar" role="progressbar" aria-valuenow="${pc}" aria-valuemin="0" aria-valuemax="100" aria-label="${DU.x('fund.aria', 'Season goal')}"><i style="width:${pc}%"></i><span>${pc}%</span></div>
     <a class="v2-btn v2-btn-p" href="${C.link ? esc(C.link) : 'support.html'}"${C.link ? ' target="_blank" rel="noopener"' : ''}>${DU.x('fund.give', 'Donate')}</a></div></section>`;
 })() : ''}
-${on('standings') ? (() => {
-  const rows = [...(d.table.league.rows || [])].sort((x, y) => (y.pts - x.pts) || ((y.gf - y.ga) - (x.gf - x.ga)) || (y.gf - x.gf));
-  let top = rows.slice(0, 5); const mi = rows.findIndex((r) => r.us); if (mi > 4) top = [...rows.slice(0, 4), rows[mi]];
-  const code = (name, f) => (name === 'Dallas United' ? 'DU' : (f && f.oppShort) || String(name).split(/\s+/).map((w) => w[0]).join('').slice(0, 3).toUpperCase());
-  const fxOf = (name) => d.fixtures.find((g) => g.opp === name);
-  const crestRow = (r) => (r.us ? DU.ourCrest('ft-tc') : fxOf(r.name) ? DU.oppCrest(fxOf(r.name), 'ft-tc') : `<span class="ft-tc ft-ini">${esc(code(r.name))}</span>`);
-  const lr = DU.lastResult(d), nx = DU.nextFixture(d); const st0 = d.settings || {};
-  const lg = esc(st0.leagueFull || st0.league || 'Metroplex Premier League');
-  const card = (f, done) => { if (!f) return ''; const [a, b] = DU.teams(f), [x1, x2] = DU.score(f);
-    const when = `${DU.dt(f.date).toLocaleDateString(DU.locale(), { day: '2-digit', month: '2-digit', year: '2-digit' })} · ${DU.fmtTime(f.time)}`;
-    return `<div class="ft-card"><div class="ft-top"><h3 class="ft-k">${done ? DU.x('ft.last', 'Last match') : DU.x('ft.next', 'Next match')}</h3><span class="ft-lg">${/^league$/i.test(DU.compName(f.comp)) || f.comp === 'League' ? lg : esc(DU.compName(f.comp))}</span></div>
-      <span class="ft-when">${esc(when)}</span>
-      <div class="ft-m"><b class="ft-c">${esc(code(a, f))}</b>${DU.crestFor(a, f, 'ft-cr')}<b class="ft-s${done ? '' : ' vs'}">${done ? `${esc(x1)} - ${esc(x2)}` : 'VS'}</b>${DU.crestFor(b, f, 'ft-cr')}<b class="ft-c">${esc(code(b, f))}</b></div>
-      ${done ? '' : DU.cdHTML(f).replace('mr-cd mch-cd', 'mr-cd ft-cd')}
-      ${f.venue ? `<span class="ft-venue">${esc(f.venue)}</span>` : ''}
-      ${on('matchCentre') ? `<a class="v2-btn v2-btn-p ft-btn" href="match-centre.html?id=${encodeURIComponent(f.id)}">${done ? DU.x('ft.report', 'Match report') : tr('c.matchCentre')}</a>` : ''}</div>`; };
-  const tbl = `<div class="ft-card ft-tbl"><div class="ft-top"><h3 class="ft-k">${DU.x('ft.rankH', 'Ranking')}</h3><span class="ft-lg">${lg}</span></div><div class="ft-th"><span>#</span><span></span><span>${DU.x('ft.team', 'Team')}</span><span>${DU.x('ft.pts', 'PTS')}</span></div><ol>${top.map((r) => `<li class="${r.us ? 'us' : ''}"><span class="ft-p">${rows.indexOf(r) + 1}</span>${crestRow(r)}<span class="ft-n">${esc(code(r.name, fxOf(r.name)))}</span><b class="ft-pts">${r.pts}</b></li>`).join('')}</ol></div>`;
-  return `<section class="v2-sec ft-sec"><div class="v2-wrap">
-    <div class="ft-head"><h2 class="v2-big">${DU.x('ft.h', 'Fixtures & table')}</h2><div class="ft-links"><a class="v2-btn v2-btn-o" href="matches.html">${DU.x('ft.cal', 'Calendar')} ›</a><a class="v2-btn v2-btn-o" href="matches.html?tab=table">${DU.x('ft.rank', 'Ranking')} ›</a></div></div>
-    <div class="ft-grid">${card(lr, true)}${card(nx, false)}${tbl}</div></div></section>`;
-})() : ''}
+${on('standings') && !spotRank ? homeRank().sec : ''}
 
 ${mtnOn ? mtnHTML() : ''}
 ${(d.honoursCfg || {}).homeOn !== false && on('honours') !== false ? DU.honoursHTML(d, { cls: 'hon-home' }) : ''}

@@ -28,7 +28,7 @@ window.DU = window.DU || {};
   DU.PAGE_FEATURE = { 'shop.html': 'shop', 'founders-shop.html': 'shop', '214-club.html': 'club214', 'tryouts.html': 'tryouts', 'founders.html': 'founders', 'story.html': 'story', 'volunteer.html': 'volunteer', 'support.html': 'support', 'partners.html': 'partners', 'dutv.html': 'dutv', 'news.html': 'news', 'account.html': 'accounts', 'login.html': 'accounts', 'team.html': 'team', 'match-centre.html': 'matchCentre', 'contact.html': 'contact' };
   // signed in to Admin on this browser = can open every hidden page, with a small banner
   // Instagram grid: 8 posts per page on computers and tablets, 2 stacked posts per page on phones (like Leeds)
-  DU.igPer = () => (window.matchMedia && matchMedia('(max-width: 760px)').matches ? 1 : 8);
+  DU.igPer = () => (window.matchMedia && matchMedia('(max-width: 760px)').matches ? 2 : 8);
   // Instagram tiles on touch screens: first tap shows likes, comments and caption; second tap opens Instagram
   document.addEventListener('click', (e) => {
     const a = e.target.closest && e.target.closest('.hx-igt'); if (!a || !(window.matchMedia && matchMedia('(hover: none)').matches)) return;
@@ -51,7 +51,7 @@ window.DU = window.DU || {};
   };
   // one news box, same on Home and under each article
   // one rule for "wide" news boxes, used on Home and the News page (phone and computer): Wide = wide, Normal = normal, Auto = every 4th story from the third
-  DU.newsWide = (p) => { if (p.size === 'Wide') return true; if (p.size === 'Normal') return false; const L = DU.publishedPosts(DU.store.get()); const i = L.findIndex((x) => x.id === p.id); return i >= 0 && i % 4 === 2; };
+  DU.newsWide = (p) => { if (p.size === 'Landscape' || p.size === 'Wide') return true; if (p.size === 'Portrait' || p.size === 'Normal') return false; const L = DU.publishedPosts(DU.store.get()); const i = L.findIndex((x) => x.id === p.id); return i >= 0 && i % 4 === 2; };
   DU.galN = (p) => (p.photos || []).filter(Boolean).length;
   DU.galBadge = (p, cls) => { const g = DU.galN(p); return g > 1 ? `<span class="${cls || 'jx-n'}" aria-label="${g} ${DU.x('ph.n', 'photos')}"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/></svg>${g}</span>` : ''; };
   DU.newsBox = (p, i) => { const esc = DU.esc, t = DU.t; const v = DU.isVideo(p.img) || /video|highlight/i.test(p.cat || ''); return `<a class="nb${DU.newsWide(p) ? ' nb-w' : ''}" href="news.html?post=${esc(p.id)}">${DU.media(p.img || (DU.galN(p) ? p.photos[0] : '') || DU.pic('brand.noPhoto', 'assets/img/stadium-night.jpg'), 'alt="" loading="lazy"')}<span class="nb-sh"></span>${DU.galBadge(p, 'jx-n nb-gal')}${v ? `<span class="nb-play">${DU.lu('play')}</span>` : ''}<span class="nb-tx"><span class="nb-cat">${esc(p.cat)}</span><span class="nb-t">${esc(t(p.title))}</span><span class="nb-btn">${v ? DU.x('hx.watchVid', 'Watch video') : DU.x('hx.readArt', 'Read article')}</span></span></a>`; };
@@ -78,6 +78,16 @@ window.DU = window.DU || {};
   DU.tbHideAtFooter();
   // home hero: the scroll mouse disappears as soon as you start scrolling
   addEventListener('scroll', () => document.documentElement.classList.toggle('hh-scrolled', scrollY > 10), { passive: true });
+  // safety net: any placeholder picture/video that reaches the page is taken out, and its box is marked .no-pic
+  (() => { const clean = (root) => { (root.querySelectorAll ? root.querySelectorAll('img[src], video[src], video[poster], source[src], [style*="assets/"]') : []).forEach((el) => {
+      if (el.closest && el.closest('.adm, #admin, [data-admin]')) return;
+      const src = el.getAttribute('src') || '', bg = el.getAttribute('style') || '';
+      if (el.tagName === 'VIDEO' && DU.PH.test(el.getAttribute('poster') || '')) el.removeAttribute('poster');
+      if ((src && DU.PH.test(src)) || (el.tagName === 'SOURCE' && DU.PH.test(src))) { const box = el.tagName === 'SOURCE' ? el.parentElement : el; if (box && box.parentElement) { box.parentElement.classList.add('no-pic'); box.remove(); } }
+      else if (bg && DU.PH.test(bg)) { el.style.backgroundImage = 'none'; el.classList.add('no-pic'); } }); };
+    if (/admin\.html/.test(location.pathname)) return;
+    const go = () => { clean(document); new MutationObserver((ms) => ms.forEach((m) => m.addedNodes.forEach((n) => { if (n.nodeType === 1) { clean(n); if (n.matches && n.matches('img, video') && DU.PH.test(n.getAttribute('src') || '')) clean(n.parentElement || document); } }))).observe(document.documentElement, { childList: true, subtree: true }); };
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go(); })();
   DU.isStaff = () => { try { return !!localStorage.getItem('du-admin'); } catch (e) { return false; } };
   DU.staffBar = (why) => { if (!DU.isStaff() || document.getElementById('duStaffBar')) return; const b = document.createElement('div'); b.id = 'duStaffBar'; b.className = 'du-staffbar';
     b.innerHTML = `<b>Staff preview</b><span>${why || 'This page is hidden from fans. You can see it because you are signed in to Admin.'}</span><a href="login.html">Fan login</a><a href="account.html?asFan=maria">Fan account</a><a href="shop.html">Shop</a><a href="founders.html">Founders</a><a href="admin.html">Back to Admin</a><button type="button" aria-label="Hide">×</button>`;
@@ -269,7 +279,10 @@ window.DU = window.DU || {};
   };
   DU.cardFlag = (p) => (p.flag ? `<img class="wc-flag" src="${DU.esc(p.flag)}" alt="">` : p.nat ? DU.natFlag(p.nat, 'wc-flag') : '');
   DU.isVideo = (src) => /^data:video\/|\.(mp4|webm|mov|m4v)(\?|#|$)/i.test(String(src || '')) || /\/video%2F|\/video\//.test(String(src || ''));
-  DU.media = (src0, attrs) => { const src = src0 || DU.pic('brand.noPhoto', 'assets/img/stadium-night.jpg'); return (DU.isVideo(src) ? `<video src="${DU.esc(src)}" autoplay muted loop playsinline preload="metadata" ${attrs || ''}></video>` : `<img src="${DU.esc(src)}" alt="" ${attrs || ''}>`); };
+  // sample / placeholder pictures and videos are not shown: the boxes stay in the club colours until real photos are added in Admin
+  DU.PH = /assets\/(?:img\/(?:p\d+|s\d+|celebrate|community|fans|flag|matchday-stadium|stadium-night|story-river|story-star|training|tactics|shop-hero)\.(?:jpg|png)|video\/club-loop[\w-]*\.(?:mp4|jpg))/i;
+  DU.isPh = (src) => !src || DU.PH.test(String(src));
+  DU.media = (src0, attrs) => { const src = src0 || DU.pic('brand.noPhoto', ''); if (DU.isPh(src)) return ''; return (DU.isVideo(src) ? `<video src="${DU.esc(src)}" autoplay muted loop playsinline preload="metadata" ${attrs || ''}></video>` : `<img src="${DU.esc(src)}" alt="" ${attrs || ''}>`); };
   DU.productTile = (p, o) => {
     o = o || {}; const esc = DU.esc, name = esc(DU.t(p.name)), money = DU.money;
     const badge = p.founders ? `<span class="pt-badge pt-badge-f">${DU.x('shop.membersOnly', 'Members only')}</span>` : o.pre ? '<span class="pt-badge pt-badge-pre">PRE-ORDER</span>' : p.isNew ? '<span class="pt-badge">NEW</span>' : '';
@@ -1151,7 +1164,7 @@ window.DU = window.DU || {};
           <p class="v2-ok" hidden data-ok>${tr('f.newsletterOk')}</p></form></div></section>` : ''}
       <footer class="v2-ft">
         <div class="v2-wrap">
-          <div class="v2-ftt"><div class="v2-fth"><p class="v2-fwe" data-en="${DU.esc(DU.x('v2.fwe', 'WE ARE DALLAS'))}" data-es="${DU.esc(DU.x('v2.fwes', 'THE HERONS'))}">${DU.esc(DU.x('v2.fwe', 'WE ARE DALLAS'))}</p><div class="v2-fts">${DU.socialBtns(d)}</div></div><a class="v2-fcr" href="index.html" aria-label="Dallas United FC"><img src="${DU.CREST}" alt=""></a></div>
+          <div class="v2-ftt"><div class="v2-fth"><p class="v2-fwe" data-en="${DU.esc(DU.x('v2.fwe', 'WE ARE DALLAS'))}" data-es="${DU.esc(DU.x('v2.fwes', 'THE HERONS'))}">${DU.esc(DU.x('v2.fwe', 'WE ARE DALLAS'))}</p><div class="v2-fts">${DU.socialBtns(d)}</div></div><a class="v2-fcr" href="index.html" aria-label="Dallas United FC"><img src="${DU.CREST_WHITE}" alt=""></a></div>
           <nav class="v2-ftc" aria-label="${tr('f.club')}">
             ${col(tr('nav.matches'), [a('matches', 'matches.html', DU.x('v2.f1', 'Fixtures & results')), a('standings', 'matches.html?tab=standings', tr('h.standings')), a('matchCentre', 'match-centre.html', tr('c.matchCentre')), a('matches', 'matchday.html', DU.x('v2.fmd', 'Matchday guide'))])}
             ${col(tr('nav.team'), [a('team', 'team.html', DU.x('v2.f2', 'Players & staff')), a('tryouts', 'tryouts.html', tr('nav.tryouts'))])}
@@ -1420,7 +1433,7 @@ window.DU = window.DU || {};
     const box = document.createElement('div'); box.id = 'duIntro'; box.setAttribute('aria-hidden', 'true'); root.appendChild(box);
     const finish = () => { box.classList.add('out'); done(); setTimeout(() => box.remove(), 600); };
     const bail = setTimeout(finish, 3800);
-    fetch(DU.CREST_WHITE).then((r) => (r.ok ? r.text() : '')).then((txt) => {
+    fetch(DU.CREST).then((r) => (r.ok ? r.text() : '')).then((txt) => {
       if (!txt || !/<svg/i.test(txt)) { clearTimeout(bail); finish(); return; }
       box.innerHTML = `<span class="dui-glow"></span><div class="dui-c">${txt.replace(/<\?xml[^>]*>/, '')}<span class="dui-ring"></span></div><div class="dui-w"><b>${'DALLAS UNITED'.split('').map((ch, k) => `<i style="--k:${k}">${ch === ' ' ? '&nbsp;' : ch}</i>`).join('')}</b><small>${DU.x('intro.we', 'We are Dallas')}</small></div>`;
       const els = box.querySelectorAll('path, circle, ellipse, polygon, rect, line, polyline');

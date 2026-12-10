@@ -1,0 +1,72 @@
+/* ===== Trinity blue try-out ("non-official version") — hand-made layer on top of theme-blue.css =====
+   One background colour everywhere (Trinity blue #2F7FC1), slate (#44596B) for cards and panels, yellow (#F2C230) only as the accent.
+   Sections get big angled shapes in deeper blues instead of background pictures (Club Brugge / SC Cambuur style). */
+html.th-blue { --tbl: #2F7FC1; --tbl-d: #2667A0; --tbl-dd: #1F5687; --tbl-l: #4A93CF; --sl: #44596B; --ye: #F2C230; background: var(--tbl); }
+html.th-blue body { background: var(--tbl) !important; color: #fff; }
+html.th-blue #main { background: transparent !important; }
+/* angled shapes behind sections (they sit behind the content, never on top of it) */
+html.th-blue .v2-sec, html.th-blue .hx-next, html.th-blue .spx-duo, html.th-blue .ft3-nl, html.th-blue .v2-ft, html.th-blue .mtn, html.th-blue .hx-mem, html.th-blue .nx-more2, html.th-blue .tq-wrap, html.th-blue .bg-white, html.th-blue .bg-navy, html.th-blue .section, html.th-blue section.container { position: relative; isolation: isolate; background-color: transparent !important; }
+html.th-blue .v2-sec::after, html.th-blue .ft3-nl::after, html.th-blue .hx-mem::after, html.th-blue .spx-duo::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; }
+html.th-blue .v2-sec:nth-of-type(4n+1)::after { background: linear-gradient(118deg, transparent 0 58%, var(--tbl-d) 58% 74%, transparent 74%), linear-gradient(118deg, transparent 0 76%, rgba(31,86,135,.55) 76% 100%); }
+html.th-blue .v2-sec:nth-of-type(4n+2)::after { background: linear-gradient(62deg, var(--tbl-d) 0 22%, transparent 22%), linear-gradient(62deg, transparent 0 24%, rgba(38,103,160,.55) 24% 30%, transparent 30%); }
+html.th-blue .v2-sec:nth-of-type(4n+3)::after { background: conic-gradient(from 225deg at 50% 0%, var(--tbl-d) 0 90deg, transparent 90deg); opacity: .9; }
+html.th-blue .v2-sec:nth-of-type(4n)::after { background: linear-gradient(135deg, transparent 0 40%, rgba(31,86,135,.6) 40% 60%, transparent 60%), linear-gradient(45deg, transparent 0 70%, var(--tbl-d) 70% 100%); }
+/* sections that used to need a background picture now use the shapes instead */
+html.th-blue .hx-dark > .hx-bg, html.th-blue .hx-mem .hx-mbg, html.th-blue .hx-mem > .hx-bg, html.th-blue .hx-next-bg { display: none !important; }
+html.th-blue .hx-dark, html.th-blue .hx-games { background: var(--tbl) !important; }
+html.th-blue .hx-dark::after { background: linear-gradient(115deg, transparent 0 8%, var(--tbl-d) 8% 30%, transparent 30%), linear-gradient(115deg, transparent 0 66%, rgba(31,86,135,.7) 66% 82%, transparent 82%) !important; }
+/* next match band: deep-blue diagonal stripes like Club Brugge */
+html.th-blue .hh-sheet > .hx-next, html.th-blue .hx-next { background: repeating-linear-gradient(135deg, var(--tbl-d) 0 120px, #2A6EAB 120px 240px) !important; }
+html.th-blue .hx-next .hx-mc { background: var(--sl) !important; border-color: transparent !important; }
+html.th-blue .hx-next .hx-mc.next { box-shadow: inset 0 0 0 2px var(--ye) !important; }
+/* text, links and buttons on blue */
+html.th-blue h1, html.th-blue h2, html.th-blue h3, html.th-blue .v2-big, html.th-blue .v2-h2 { color: #fff; }
+html.th-blue .v2-kick, html.th-blue .eyebrow, html.th-blue .sx-pk { color: var(--ye) !important; }
+html.th-blue .v2-more { color: #fff !important; }
+html.th-blue .v2-more svg { color: var(--ye); }
+html.th-blue .v2-btn-p, html.th-blue .btn-primary, html.th-blue .btn.btn-blue { background: var(--sl) !important; border-color: var(--sl) !important; color: #fff !important; }
+html.th-blue .v2-btn-o, html.th-blue .btn-ghost { border-color: #fff !important; color: #fff !important; background: transparent !important; }
+@media (hover: hover) { html.th-blue .v2-btn-p:hover, html.th-blue .v2-btn-o:hover, html.th-blue .btn-primary:hover { background: #fff !important; border-color: #fff !important; color: var(--sl) !important; } }
+html.th-blue a.v2-ic, html.th-blue button.v2-ic { border-color: rgba(255,255,255,.7) !important; color: #fff !important; background: transparent !important; }
+html.th-blue p, html.th-blue li, html.th-blue small, html.th-blue label { color: inherit; }
+/* top bar: deep blue once you scroll (see-through over the home video stays) */
+html.th-blue body .tb.solid, html.th-blue body:not(.hh) .tb { background: var(--tbl-dd) !important; }
+html.th-blue .tb-dots { background: var(--tbl-d) !important; }
+/* cards */
+html.th-blue .tq-card, html.th-blue .sx-part, html.th-blue .sx-vals li, html.th-blue .sx-col, html.th-blue .sx-fd { background: var(--sl) !important; }
+html.th-blue .jx, html.th-blue .nb, html.th-blue .hx-igt, html.th-blue .tvx { background-color: var(--sl) !important; }
+html.th-blue table, html.th-blue .mt2 { color: #fff; }
+html.th-blue .mt2 tr.us, html.th-blue .ft-tbl li.us { background: rgba(242,194,48,.16) !important; }
+html.th-blue input:not([type=checkbox]):not([type=radio]), html.th-blue textarea, html.th-blue select { background: #fff !important; color: #0C0E11 !important; border-color: transparent !important; }
+/* newsletter + footer: footer gets a giant "DU" in deeper blue behind it (SC Cambuur style) */
+html.th-blue .ft3-nl { background: var(--tbl-d) !important; }
+html.th-blue .ft3-nl::after { background: linear-gradient(115deg, transparent 0 62%, var(--tbl-dd) 62% 100%); }
+html.th-blue .v2-ft { background: var(--tbl-dd) !important; overflow: hidden; }
+html.th-blue .v2-ft::before { content: "DU"; position: absolute; z-index: -1; right: -2vw; bottom: -8vw; font-family: var(--font-display, 'Anton', Impact, sans-serif); font-size: clamp(260px, 44vw, 760px); line-height: .8; color: rgba(47,127,193,.35); pointer-events: none; }
+html.th-blue .v2-ftc h3, html.th-blue .v2-ftc h4, html.th-blue .v2-ftc strong, html.th-blue .v2-ft .v2-ftc > div > :first-child { color: var(--ye) !important; }
+html.th-blue .v2-cp, html.th-blue .v2-ftl a { color: rgba(255,255,255,.85) !important; }
+/* player spotlight + ranking side by side */
+.spx-duo { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(320px, 1fr); }
+.spx-duo > .spx { min-width: 0; }
+.spx-rank { padding: clamp(28px, 3.4vw, 56px); display: flex; flex-direction: column; gap: 18px; background: #1A1D22; color: #fff; }
+.spx-rank .ft-card { margin: 0; background: transparent !important; border: 0 !important; box-shadow: none !important; padding: 0 !important; }
+.spx-rank .v2-more { align-self: flex-start; }
+html.th-blue .spx-rank { background: var(--tbl-d) !important; }
+@media (max-width: 1000px) { .spx-duo { grid-template-columns: 1fr; } }
+/* keep blue as THE background: big home bands that were dark/slate become blue too */
+html.th-blue .nbx, html.th-blue .hx-social, html.th-blue .hx-mem, html.th-blue .mtn, html.th-blue .hx-tvsec, html.th-blue .v2-lt, html.th-blue .v2-wt, html.th-blue .v2-dk, html.th-blue .tq-body, html.th-blue .mt-body, html.th-blue .bg-white, html.th-blue .bg-light, html.th-blue .bg-navy, html.th-blue .bg-ink, html.th-blue .bg-dark { background: var(--tbl) !important; background-image: none !important; }
+html.th-blue .hh-sheet { background: var(--tbl) !important; }
+html.th-blue .hh-hero { background: radial-gradient(120% 90% at 50% 30%, var(--tbl-l) 0%, var(--tbl-d) 60%, var(--tbl-dd) 100%) !important; }
+html.th-blue .v2-ft::before { color: rgba(74,147,207,.32); }
+html.th-blue body #main .nbx, html.th-blue body #main .hx-social, html.th-blue body #main .hx-mem, html.th-blue body #main .mtn, html.th-blue body #main .hx-games, html.th-blue body #main .hx-dark, html.th-blue body #main .hx-mb, html.th-blue body #main .v2-lt, html.th-blue body #main .v2-wt, html.th-blue body #main .v2-dk, html.th-blue body #main .bg-white, html.th-blue body #main .bg-navy, html.th-blue body #main .bg-dark, html.th-blue body #main .bg-ink, html.th-blue body #main .tq-body { background-color: transparent !important; background-image: none !important; }
+html.th-blue body #main .hx-mem .hx-bg, html.th-blue body #main .c214-blur { display: none !important; }
+/* cards and bands that kept the old black */
+html.th-blue body #main .hx-tc, html.th-blue body #main .hx-gc, html.th-blue body #main .tq-coach, html.th-blue body #main .fm-map { background-color: var(--sl) !important; }
+html.th-blue body #main .bg-deep { background-color: var(--tbl-d) !important; }
+/* page heroes: deep-blue shapes until a real picture is added (pictures still show on top) */
+html.th-blue body #main .th-hero, html.th-blue body #main .mch, html.th-blue body #main .tvh2, html.th-blue body #main .club-hero, html.th-blue body #main .nx-ah { background: linear-gradient(118deg, var(--tbl-d) 0 46%, var(--tbl-dd) 46% 70%, #1B4C78 70%) !important; }
+html.th-blue body #main .sx-scr { background: linear-gradient(118deg, var(--tbl-d) 0 50%, var(--tbl-dd) 50%) ; }
+html.th-blue .sx-grain { background: linear-gradient(to bottom, rgba(31,86,135,.2), rgba(31,86,135,0) 40%, rgba(31,86,135,.4)) !important; }
+html.th-blue body .tb .hh-tools, html.th-blue body .tb .tb-r, html.th-blue body .tb [class*="tools"] { background: var(--tbl-dd) !important; }
+html.th-blue.hh-ptop:not(.hh-menu) body.hh .tb .hh-tools { background: transparent !important; }
+html.th-blue body #main .nbx-bar, html.th-blue body #main .hx-foot { background: transparent !important; }

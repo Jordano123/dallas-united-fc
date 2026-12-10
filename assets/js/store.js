@@ -80,6 +80,7 @@ window.DU = window.DU || {};
       if ((d.version || 1) < 14 && Array.isArray(d.videos)) {
         d.videos.forEach((v) => { const b = (base.videos || []).find((x) => x.id === v.id); if (b && v.tag === undefined) { v.tag = b.tag || ''; v.slide = !!b.slide; } });
       }
+      if ((d.version || 1) < 44) { (d.posts || []).forEach((p) => { if (p.size === 'Wide') p.size = 'Landscape'; else if (p.size === 'Normal') p.size = 'Portrait'; }); /* news box shape renamed */ }
       if ((d.version || 1) < 43) { if (d.tryTexts) d.tryTexts.spotsOn = false; /* spots-left counter off */ }
       if ((d.version || 1) < 42) {
         const H = d.home2 || {}; if (H.ig214Posts === undefined) { H.ig214Posts = '36'; H.ig214Followers = '820'; H.ig214Following = '140'; }

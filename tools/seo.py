@@ -176,8 +176,8 @@ def head_block(f):
     lines += [
         '<meta name="theme-color" content="#0C0E11">',
         # browser-tab icon and home-screen icon: same on every page (change ?v= when the icon changes so browsers load the new one)
-        '<link rel="icon" href="assets/brand/favicon.svg?v=4" type="image/svg+xml">', '<link rel="icon" href="assets/brand/favicon-32.png?v=4" sizes="32x32">',
-        '<link rel="icon" href="favicon.ico?v=4" sizes="48x48">', '<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png?v=4">',
+        '<link rel="icon" href="assets/brand/favicon.svg?v=5" type="image/svg+xml">', '<link rel="icon" href="assets/brand/favicon-32.png?v=5" sizes="32x32">',
+        '<link rel="icon" href="favicon.ico?v=5" sizes="48x48">', '<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png?v=5">',
         '<meta name="geo.region" content="US-TX"><meta name="geo.placename" content="Dallas">',
         '<!-- link previews (WhatsApp, iMessage, Facebook, X) -->',
         '<meta property="og:type" content="website">',
@@ -205,8 +205,8 @@ def head_block(f):
                 {'@type': 'ListItem', 'position': 1, 'name': CLUB, 'item': SITE + '/'},
                 {'@type': 'ListItem', 'position': 2, 'name': crumb, 'item': url(f)}]})
         lines.append(ld({'@context': 'https://schema.org', '@graph': graph}))
-    # 'du-first' shows the crest intro when someone arrives on the site or reloads a page (not when moving between pages) (assets/js/ui.js > DU.intro); it removes itself after 4 seconds no matter what
-    lines.append("<script>document.documentElement.classList.add('js');try{var n=(performance.getEntriesByType&&performance.getEntriesByType('navigation')[0])||{},r=document.referrer,inside=r&&r.indexOf(location.host)>-1;if(!localStorage.getItem('du.nointro')&&(n.type==='reload'||!inside)&&!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('du-first');setTimeout(function(){document.documentElement.classList.remove('du-first')},4600)}}catch(e){}</script>")
+    # 'du-first' shows the crest intro once per visit: when someone opens the website (not on every page or reload) (assets/js/ui.js > DU.intro); it removes itself after 4 seconds no matter what
+    lines.append("<script>document.documentElement.classList.add('js');try{var tq=location.search.match(/[?&]theme=(blue|official)/);if(tq)localStorage.setItem('du.theme',tq[1]);if((window.DU_DEFAULT_THEME||'official')==='blue'&&!localStorage.getItem('du.theme'))localStorage.setItem('du.theme','blue');if(localStorage.getItem('du.theme')==='blue')document.documentElement.classList.add('th-blue')}catch(e){}try{var seen=sessionStorage.getItem('du.seen');sessionStorage.setItem('du.seen','1');if(!seen&&!localStorage.getItem('du.nointro')&&!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('du-first');setTimeout(function(){document.documentElement.classList.remove('du-first')},4600)}}catch(e){}</script>")
     return '<!-- seo:start (made by tools/seo.py) -->\n  ' + '\n  '.join(lines) + '\n  <!-- seo:end -->'
 
 def body_block(f):
